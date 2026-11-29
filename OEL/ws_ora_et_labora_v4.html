@@ -1,0 +1,1729 @@
+<!DOCTYPE html>
+<html lang="id" data-lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17251f">
+<meta name="description" content="Workshop Realizing Ora Et Labora v4.0 (Bilingual ID/EN): Algoritma Imanen (ORA) vs Algoritma Empiris Berjarak (LABORA), 3 Book Smart, Reality Audit Serigala Batin 5 Titik (Daud & Ken Arok), 3 Street Smart (Billiard, AI LLM, Entrepreneurship & Innovator Mindset), Mahkota Bukti Fan Li / Tao Zhu Gong Si Manusia Trifibi, 5 Babak Video, dan Before-After Mindset Test.">
+<title>Workshop Realizing Ora Et Labora — v4.0 (ID / EN)</title>
+<style>
+:root{
+  --ink:#1f2720;
+  --muted:#5e6960;
+  --paper:#f7f5ef;
+  --card:#fffefa;
+  --green:#234b3b;
+  --green-dark:#17251f;
+  --gold:#c69a4b;
+  --gold-soft:#f3e7ce;
+  --crimson:#8c2f27;
+  --crimson-soft:#fdf1ef;
+  --indigo:#2c3e5e;
+  --indigo-soft:#eef2f8;
+  --line:#e4e0d5;
+  --soft:#edf1e9;
+  --shadow:0 14px 40px rgba(23,37,31,.08);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font:16px/1.75 Georgia,'Times New Roman',serif;
+}
+a{color:var(--green)}
+code{font-family:Consolas,'Courier New',monospace;background:#ece8dc;padding:2px 6px;border-radius:5px;font-size:.88em}
+
+/* Bilingual Engine */
+html[data-lang="id"] [data-lang="en"]{display:none !important}
+html[data-lang="en"] [data-lang="id"]{display:none !important}
+
+/* Topbar */
+.topbar{
+  position:sticky;top:0;z-index:100;
+  background:rgba(23,37,31,.96);
+  backdrop-filter:blur(8px);
+  color:#e9e6da;
+  padding:11px 4vw;
+  display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;
+  border-bottom:1px solid rgba(198,154,75,.35);
+  font:600 12px/1.4 Arial,sans-serif;
+}
+.brand-pill{
+  display:inline-flex;align-items:center;gap:8px;
+  letter-spacing:.08em;text-transform:uppercase;color:#f4efe4;
+}
+.ver-badge{
+  background:var(--gold);color:#17251f;
+  padding:3px 8px;border-radius:99px;font-weight:800;font-size:11px;letter-spacing:.06em;
+}
+.topbar-right{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.topbar-nav{display:flex;gap:11px;flex-wrap:wrap}
+.topbar-nav a{color:#d9e0d5;text-decoration:none;font-size:12px}
+.topbar-nav a:hover{color:#e8ca8e}
+.lang-switch{
+  display:inline-flex;background:#101b16;border:1px solid rgba(198,154,75,.45);
+  border-radius:99px;padding:2px;gap:2px;
+}
+.lang-btn{
+  border:0;background:transparent;color:#d6ddd2;cursor:pointer;
+  padding:5px 11px;border-radius:99px;font:700 11px/1 Arial,sans-serif;letter-spacing:.08em;
+}
+.lang-btn.active{background:var(--gold);color:#17251f}
+
+/* Layout Containers */
+.wrap{width:min(1140px,92vw);margin:auto}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#17251f 0%,#224436 55%,#4a5f48 100%);
+  color:#fff;
+  padding:64px 0 52px;
+  border-bottom:4px solid var(--gold);
+}
+.eyebrow{
+  display:inline-block;
+  font:700 11px/1.4 Arial,sans-serif;
+  letter-spacing:.18em;text-transform:uppercase;
+  color:#e8ca8e;margin-bottom:12px;
+}
+.hero h1{
+  font:700 clamp(32px,5vw,56px)/1.1 Georgia,serif;
+  margin:0 0 16px;max-width:940px;
+}
+.hero .dek{
+  font:italic clamp(17px,2.1vw,21px)/1.58 Georgia,serif;
+  color:#e8ece4;max-width:880px;margin:0 0 26px;
+}
+.credit-strip{
+  display:flex;flex-wrap:wrap;gap:10px 16px;
+  font:13px/1.5 Arial,sans-serif;color:#dbe3d7;
+}
+.credit-chip{
+  background:rgba(255,255,255,.09);
+  border:1px solid rgba(232,202,142,.35);
+  border-radius:99px;padding:6px 14px;
+}
+.credit-chip strong{color:#f2d79c}
+
+/* Main Grid */
+.layout{
+  display:grid;
+  grid-template-columns:255px minmax(0,1fr);
+  gap:36px;align-items:start;
+  padding:36px 0 80px;
+}
+.toc{
+  position:sticky;top:68px;
+  background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);padding:18px 18px 14px;
+  box-shadow:var(--shadow);font:13px/1.45 Arial,sans-serif;
+}
+.toc-title{
+  display:block;color:var(--green);font-weight:800;
+  letter-spacing:.1em;text-transform:uppercase;font-size:11px;
+  margin-bottom:10px;padding-bottom:8px;border-bottom:2px solid var(--gold-soft);
+}
+.toc a{
+  display:block;text-decoration:none;color:#2c3b32;
+  padding:7px 4px;border-bottom:1px solid #efece4;transition:color .15s;
+}
+.toc a:hover{color:var(--gold)}
+.toc a:last-child{border:0}
+.toc .new-tag{
+  display:inline-block;background:var(--indigo);color:#fff;
+  font-size:9.5px;font-weight:800;padding:1px 6px;border-radius:99px;
+  margin-left:5px;vertical-align:middle;letter-spacing:.05em;
+}
+.toc .new-tag.crimson{background:var(--crimson)}
+
+.article{min-width:0}
+.section-block{margin-bottom:56px;scroll-margin-top:78px}
+.section-kicker{
+  font:700 11px/1.3 Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--gold);margin-bottom:6px;display:block;
+}
+.section-block h2{
+  font:700 clamp(24px,3vw,33px)/1.22 Georgia,serif;
+  color:var(--green);margin:0 0 14px;
+}
+.section-block h3{
+  font:700 19px/1.3 Georgia,serif;color:var(--green-dark);margin:22px 0 10px;
+}
+.section-block p{margin:0 0 16px}
+
+/* Callouts & Quotes */
+.callout{
+  background:var(--soft);border:1px solid #d5dfd1;border-left:4px solid var(--green);
+  border-radius:12px;padding:18px 22px;margin:20px 0;
+}
+.callout.gold{background:#fbf7ed;border-color:#ead9b4;border-left-color:var(--gold)}
+.callout.crimson{background:var(--crimson-soft);border-color:#ecc6c1;border-left-color:var(--crimson)}
+.callout.indigo{background:var(--indigo-soft);border-color:#cfd9ea;border-left-color:var(--indigo)}
+.callout strong{color:var(--green-dark)}
+blockquote{
+  margin:22px 0;padding:18px 22px;
+  border-left:4px solid var(--gold);background:#f1eee4;
+  font:italic 18px/1.55 Georgia,serif;color:#223329;border-radius:0 12px 12px 0;
+}
+
+/* Interactive Slide Deck */
+.deck-box{
+  background:var(--card);border:1px solid var(--line);border-top:4px solid var(--gold);
+  border-radius:16px;padding:24px;box-shadow:var(--shadow);margin-bottom:46px;
+}
+.deck-stage-wrap{
+  width:100%;min-height:420px;
+  background:linear-gradient(135deg,#17251f 0%,#234234 100%);
+  border-radius:12px;overflow:hidden;display:flex;flex-direction:column;
+  border:1px solid #2b3f35;color:#f7f5ef;
+}
+.deck-stage{
+  flex:1;padding:28px 32px;display:flex;flex-direction:column;justify-content:center;
+}
+.slide-kicker{
+  font:700 11px/1.3 Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;
+  color:#e8ca8e;margin-bottom:8px;
+}
+.slide-title{
+  font:700 clamp(21px,2.8vw,32px)/1.2 Georgia,serif;color:#fff;margin:0 0 10px;
+}
+.slide-sub{
+  font:italic 16px/1.5 Georgia,serif;color:#dce4d8;margin:0 0 18px;
+}
+.slide-cards{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;
+}
+.slide-card{
+  background:rgba(255,254,250,.08);border:1px solid rgba(232,202,142,.28);
+  border-radius:10px;padding:13px 15px;font:13.5px/1.5 Arial,sans-serif;color:#eef2eb;
+}
+.slide-card strong{display:block;color:#f0d295;margin-bottom:4px;font-size:13px}
+.deck-controls{
+  background:#101a15;border-top:1px solid rgba(232,202,142,.22);
+  padding:11px 18px;display:flex;justify-content:space-between;align-items:center;
+  gap:12px;flex-wrap:wrap;font:12px/1.4 Arial,sans-serif;color:#cfd8cc;
+}
+.deck-btns{display:flex;gap:8px;flex-wrap:wrap}
+.btn{
+  background:var(--green);color:#fff;border:1px solid rgba(232,202,142,.4);
+  border-radius:8px;padding:7px 13px;font:700 12px/1.2 Arial,sans-serif;
+  cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px;
+}
+.btn:hover{background:#2d5e4a}
+.btn.outline{background:transparent;color:#f0d295}
+.btn.outline:hover{background:rgba(232,202,142,.12)}
+.btn.light{background:#fff;color:var(--green);border-color:var(--green)}
+.btn.light:hover{background:var(--soft)}
+
+/* Grids & Cards */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:18px 0}
+.three-col{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:18px 0}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px;box-shadow:var(--shadow);
+}
+.card.top-green{border-top:4px solid var(--green)}
+.card.top-gold{border-top:4px solid var(--gold)}
+.card.top-crimson{border-top:4px solid var(--crimson)}
+.card.top-indigo{border-top:4px solid var(--indigo)}
+.card-tag{
+  display:inline-block;font:700 10.5px/1.2 Arial,sans-serif;letter-spacing:.12em;
+  text-transform:uppercase;padding:3px 9px;border-radius:99px;margin-bottom:10px;
+  background:var(--soft);color:var(--green);
+}
+.card-tag.gold{background:var(--gold-soft);color:#705014}
+.card-tag.crimson{background:var(--crimson-soft);color:var(--crimson)}
+.card-tag.indigo{background:var(--indigo-soft);color:var(--indigo)}
+.card h4{margin:0 0 8px;font:700 18px/1.3 Georgia,serif;color:var(--green-dark)}
+.card p{font-size:14.5px;line-height:1.65;margin:0 0 10px}
+.card ul{margin:8px 0 0 18px;padding:0;font:14px/1.6 Arial,sans-serif;color:#334036}
+.card li{margin-bottom:6px}
+
+/* Symmetry Banner */
+.sym-banner{
+  background:linear-gradient(135deg,#17251f 0%,#263f33 100%);
+  color:#f7f5ef;border-radius:14px;padding:18px 22px;margin:20px 0;
+  border:1px solid rgba(198,154,75,.4);
+  display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:12px;align-items:center;
+  text-align:center;font:13px/1.45 Arial,sans-serif;
+}
+.sym-node{background:rgba(255,255,255,.07);border-radius:10px;padding:12px}
+.sym-node strong{display:block;color:#f2d79c;font-size:13.5px;margin-bottom:3px}
+.sym-arrow{font-size:20px;color:var(--gold);font-weight:800}
+
+/* Accordion */
+details.acc{
+  background:#faf8f1;border:1px solid var(--line);border-radius:10px;
+  padding:12px 16px;margin-top:12px;font:14px/1.6 Arial,sans-serif;
+}
+details.acc summary{
+  cursor:pointer;font-weight:700;color:var(--green);list-style:none;
+  display:flex;justify-content:space-between;align-items:center;
+}
+details.acc summary::after{content:"+";font-size:18px;color:var(--gold);font-weight:800}
+details.acc[open] summary::after{content:"−"}
+details.acc ol{margin:12px 0 4px 20px;padding:0}
+details.acc li{margin-bottom:6px}
+
+/* 5-Point Lupus Interactive Switcher */
+.lupus-toggle-bar{
+  display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 18px;
+}
+.lupus-mode-btn{
+  border:1px solid var(--line);background:var(--card);color:var(--ink);
+  padding:9px 16px;border-radius:99px;cursor:pointer;
+  font:700 12.5px/1.2 Arial,sans-serif;transition:all .15s;
+}
+.lupus-mode-btn.active-lupus{background:var(--crimson);color:#fff;border-color:var(--crimson)}
+.lupus-mode-btn.active-sovereign{background:var(--green);color:#fff;border-color:var(--green)}
+.anatomy-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:14px 0;
+}
+.anatomy-card{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:16px 18px;box-shadow:var(--shadow);transition:border-color .2s;
+}
+.anatomy-card.mode-lupus{border-left:4px solid var(--crimson)}
+.anatomy-card.mode-sovereign{border-left:4px solid var(--green)}
+.anatomy-head{
+  display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;
+  font:700 14px/1.3 Arial,sans-serif;
+}
+.anatomy-num{
+  font-size:11px;padding:2px 8px;border-radius:99px;background:var(--soft);color:var(--green);
+}
+.anatomy-card.mode-lupus .anatomy-num{background:var(--crimson-soft);color:var(--crimson)}
+.anatomy-body{font:13.5px/1.6 Arial,sans-serif;color:#303d33;margin:0}
+
+/* Fan Li Crown Box */
+.crown-hero{
+  background:linear-gradient(135deg,#17251f 0%,#26384d 100%);
+  color:#f7f5ef;border-radius:16px;padding:26px 28px;margin:18px 0 22px;
+  border:1px solid rgba(198,154,75,.45);box-shadow:var(--shadow);
+}
+.crown-hero h3{color:#f2d79c;margin:0 0 10px;font-size:22px}
+.crown-hero p{color:#e2e8e0;margin:0 0 12px;font-size:15px}
+.cycle-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.cycle-pill{
+  background:rgba(198,154,75,.16);border:1px solid rgba(198,154,75,.45);
+  color:#f5deab;padding:6px 13px;border-radius:99px;font:700 12px/1.3 Arial,sans-serif;
+}
+
+/* Tables */
+.table-wrap{overflow-x:auto;margin:18px 0;border-radius:12px;border:1px solid var(--line);box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;background:var(--card);font:14px/1.55 Arial,sans-serif}
+th{
+  background:var(--green-dark);color:#f3ebd8;text-align:left;
+  padding:12px 14px;font-weight:700;font-size:12.5px;letter-spacing:.04em;
+}
+td{padding:12px 14px;border-bottom:1px solid #ece8dd;vertical-align:top}
+tr:last-child td{border-bottom:0}
+tr:nth-child(even) td{background:#faf9f4}
+
+/* Video Chapters */
+.video-chapter{
+  background:var(--card);border:1px solid var(--line);border-radius:16px;
+  padding:22px;margin-bottom:22px;box-shadow:var(--shadow);
+  display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:22px;align-items:center;
+}
+.video-meta{font:700 11px/1.3 Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.video-chapter h3{margin:0 0 8px;font:700 20px/1.28 Georgia,serif;color:var(--green)}
+.video-quote{font:italic 15px/1.5 Georgia,serif;color:#4a584d;margin:0 0 12px}
+.video-player-box{
+  background:#0f1713;border-radius:12px;overflow:hidden;border:1px solid #2b3c33;
+  display:flex;flex-direction:column;align-items:center;
+}
+.video-player-box video{
+  width:100%;aspect-ratio:9/16;max-height:360px;object-fit:cover;display:block;background:#000;
+}
+.video-file-bar{
+  width:100%;padding:8px 10px;background:#17251f;
+  display:flex;justify-content:space-between;align-items:center;gap:8px;
+  font:11.5px/1.2 Consolas,monospace;color:#e8ca8e;
+}
+.video-file-bar a{color:#fff;text-decoration:none;font-family:Arial,sans-serif;font-weight:700}
+.video-file-bar a:hover{text-decoration:underline}
+
+/* Simulator Before-After */
+.sim-box{
+  background:var(--card);border:1px solid var(--line);border-top:4px solid var(--green);
+  border-radius:16px;padding:24px;box-shadow:var(--shadow);
+}
+.sim-grid{display:grid;grid-template-columns:1fr;gap:14px;margin:18px 0}
+.sim-row{
+  background:#faf8f2;border:1px solid #e6e2d6;border-radius:10px;padding:14px 16px;
+}
+.sim-row-title{font:700 14px/1.4 Arial,sans-serif;color:var(--green-dark);margin-bottom:8px}
+.sim-sliders{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.slider-group label{
+  display:flex;justify-content:space-between;font:600 12px/1.4 Arial,sans-serif;color:var(--muted);margin-bottom:4px;
+}
+.slider-group input[type="range"]{width:100%;accent-color:var(--green);cursor:pointer}
+.sim-results{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px;
+}
+.kpi{
+  background:var(--green-dark);color:#fff;border-radius:12px;padding:14px 16px;text-align:center;
+}
+.kpi-label{font:700 10.5px/1.3 Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#d6dfd3}
+.kpi-val{font:800 24px/1.2 Arial,sans-serif;color:#f2d79c;margin-top:4px}
+
+/* Footer */
+.footer{
+  background:var(--green-dark);color:#e4e7de;padding:38px 0;
+  border-top:4px solid var(--gold);font:13px/1.6 Arial,sans-serif;
+}
+.footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+.footer a{color:#f0d295}
+.endmark{font:700 28px Georgia,serif;color:var(--gold);margin-top:10px;letter-spacing:.06em}
+
+@media(max-width:960px){
+  .layout{display:block;padding-top:20px}
+  .toc{position:relative;top:auto;margin-bottom:28px}
+  .two-col,.three-col,.sim-sliders,.sim-results,.sym-banner{grid-template-columns:1fr}
+  .sym-arrow{transform:rotate(90deg)}
+  .video-chapter{grid-template-columns:1fr}
+  .video-player-box{max-width:260px;margin:auto}
+}
+</style>
+</head>
+<body>
+
+<!-- STICKY TOPBAR -->
+<header class="topbar">
+  <div class="brand-pill">
+    <span class="ver-badge">v4.0 · BILINGUAL</span>
+    <span data-lang="id">Workshop Realizing Ora Et Labora</span>
+    <span data-lang="en">Realizing Ora Et Labora Workshop</span>
+  </div>
+  <div class="topbar-right">
+    <nav class="topbar-nav" aria-label="Quick navigation">
+      <a href="#deck"><span data-lang="id">Deck 16 Slide</span><span data-lang="en">16-Slide Deck</span></a>
+      <a href="#book-smart">3 Book Smart</a>
+      <a href="#serigala-batin"><span data-lang="id">Serigala Batin</span><span data-lang="en">Inner Wolf</span></a>
+      <a href="#street-smart">3 Street Smart</a>
+      <a href="#fan-li">Fan Li</a>
+      <a href="#simulator">Before–After</a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language switcher">
+      <button type="button" class="lang-btn active" id="btn-id" onclick="setLang('id')">ID</button>
+      <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow" data-lang="id">Pelatihan ½ Hari · 26 SDM · Simetri Utuh 3 Book Smart ↔ Reality Audit ↔ 3 Street Smart ↔ Fan Li</span>
+    <span class="eyebrow" data-lang="en">Half-Day Workshop · 26 Staff · Full Symmetry: 3 Book Smart ↔ Reality Audit ↔ 3 Street Smart ↔ Fan Li</span>
+
+    <h1 data-lang="id">Workshop Realizing<br>Ora Et Labora</h1>
+    <h1 data-lang="en">Realizing<br>Ora Et Labora Workshop</h1>
+
+    <p class="dek" data-lang="id">Menyatukan Algoritma Imanen (Kaki Kiri ORA — 3 Buku &amp; Saraf Vagus), Reality Audit Menjinakkan Serigala Batin 5 Titik (Daud &amp; Ken Arok), dan Algoritma Empiris Berjarak (Kaki Kanan LABORA — Billiard Thinking, AI LLM, Entrepreneurship &amp; Innovator Mindset) dengan Mahkota Bukti Sejarah Fan Li (Tao Zhu Gong), Si Manusia Trifibi.</p>
+    <p class="dek" data-lang="en">Uniting the Immanent Algorithm (Left Foot ORA — 3 Books &amp; Vagus Nerve), the 5-Point Inner Wolf Reality Audit (David &amp; Ken Arok), and the Detached Empirical Algorithm (Right Foot LABORA — Billiard Thinking, AI LLMs, Entrepreneurship &amp; Innovator Mindset), crowned by the historical proof of Fan Li (Tao Zhu Gong), the Triphibian Sovereign.</p>
+
+    <div class="credit-strip">
+      <span class="credit-chip">
+        <span data-lang="id">Pembicara:</span><span data-lang="en">Speaker:</span>
+        <strong>Bagong Setya — Shunda Depok</strong>
+      </span>
+      <span class="credit-chip">
+        <span data-lang="id">Gagasan &amp; Arsitektur:</span><span data-lang="en">Concept &amp; Architecture:</span>
+        <strong data-lang="id">Narasumber Anonim</strong><strong data-lang="en">Anonymous Contributor</strong>
+      </span>
+      <span class="credit-chip">
+        <span data-lang="id">Target:</span><span data-lang="en">Target:</span>
+        <strong data-lang="id">26 SDM · Before–After Mindset Shifting (6 Indikator)</strong>
+        <strong data-lang="en">26 Staff · Before–After Mindset Shifting (6 Indicators)</strong>
+      </span>
+    </div>
+  </div>
+</section>
+
+<!-- MAIN CONTENT -->
+<main class="wrap">
+  <div class="layout">
+
+    <!-- STICKY TOC -->
+    <aside class="toc" aria-label="Daftar Isi">
+      <span class="toc-title" data-lang="id">Peta Alur Workshop v4.0</span>
+      <span class="toc-title" data-lang="en">Workshop Roadmap v4.0</span>
+      <a href="#deck">00 · <span data-lang="id">Deck Presentasi (16 Slide)</span><span data-lang="en">Presentation Deck (16 Slides)</span></a>
+      <a href="#blessed-2-langkah">01 · <span data-lang="id">Algoritma Imanen vs. Empiris</span><span data-lang="en">Immanent vs. Empirical</span> <span class="new-tag">v4</span></a>
+      <a href="#book-smart">02 · <span data-lang="id">Book Smart (3 Kartu Buku)</span><span data-lang="en">Book Smart (3 Book Cards)</span></a>
+      <a href="#serigala-batin">03 · <span data-lang="id">Serigala Batin &amp; 5 Titik</span><span data-lang="en">Inner Wolf &amp; 5 Points</span> <span class="new-tag crimson">v3</span></a>
+      <a href="#street-smart">04 · <span data-lang="id">Street Smart (3 Jalur)</span><span data-lang="en">Street Smart (3 Tracks)</span> <span class="new-tag">v4</span></a>
+      <a href="#fan-li">05 · <span data-lang="id">Fan Li · Si Manusia Trifibi</span><span data-lang="en">Fan Li · The Triphibian</span> <span class="new-tag">v4</span></a>
+      <a href="#babak-video">06 · <span data-lang="id">5 Babak Video Lokal</span><span data-lang="en">5 Local Video Chapters</span></a>
+      <a href="#rundown">07 · <span data-lang="id">Rundown ½ Hari (3,5 Jam)</span><span data-lang="en">Half-Day Rundown (3.5 Hrs)</span></a>
+      <a href="#simulator">08 · <span data-lang="id">Simulator Before–After (6)</span><span data-lang="en">Before–After Simulator (6)</span></a>
+      <a href="#referensi">09 · <span data-lang="id">Referensi &amp; Tautan</span><span data-lang="en">References &amp; Links</span></a>
+    </aside>
+
+    <!-- ARTICLE BODY -->
+    <div class="article">
+
+      <!-- 00. INTERACTIVE DECK -->
+      <section id="deck" class="deck-box">
+        <span class="section-kicker" data-lang="id">00 · Deck Presentasi Interaktif · 16 Slide Bilingual</span>
+        <span class="section-kicker" data-lang="en">00 · Interactive Presentation Deck · 16 Bilingual Slides</span>
+        <div class="deck-stage-wrap" id="deckBox">
+          <div class="deck-stage" id="slideStage"></div>
+          <div class="deck-controls">
+            <div class="deck-btns">
+              <button type="button" class="btn" onclick="prevSlide()">&#9664; <span data-lang="id">Sebelumnya</span><span data-lang="en">Prev</span></button>
+              <button type="button" class="btn" onclick="nextSlide()"><span data-lang="id">Berikutnya</span><span data-lang="en">Next</span> &#9654;</button>
+              <button type="button" class="btn outline" onclick="toggleFullscreenDeck()">&#9974; <span data-lang="id">Layar Penuh</span><span data-lang="en">Fullscreen</span></button>
+            </div>
+            <span id="slideCounter">Slide 1 / 16</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 01. BLESSED THINKING 2 LANGKAH: IMANEN VS EMPIRIS -->
+      <section id="blessed-2-langkah" class="section-block">
+        <span class="section-kicker" data-lang="id">01 · Fondasi Epistemologi · Membongkar Bangunan Lama</span>
+        <span class="section-kicker" data-lang="en">01 · Epistemological Foundation · Dismantling the Old Structure</span>
+        <h2 data-lang="id">Dua Algoritma Gerak: Imanen (ORA) × Empiris Berjarak (LABORA)</h2>
+        <h2 data-lang="en">Two Algorithms of Motion: Immanent (ORA) × Detached Empirical (LABORA)</h2>
+
+        <p data-lang="id">Manusia tidak bisa berjalan jauh dengan satu kaki. <strong>Bangunan Lama</strong> adalah jebakan orang-orang yang hanya berhenti pada <strong>ORA (berdoa saja)</strong> tetapi menolak melangkah ke porsi <strong>Agensi</strong> dari hukum <em>Sebab–Akibat–Konsekuensi–Agensi</em>—terus-menerus melempar porsi <em>Labora</em>-nya kepada Tuhan. Kunci kedaulatan adalah <strong>Blessed Thinking 2 Langkah Lengkap</strong> yang memisahkan sekaligus mengunci dua mode algoritma berpikir:</p>
+        <p data-lang="en">No human can walk far on one foot. The <strong>Old Structure</strong> is the trap of people who stop at <strong>ORA (prayer alone)</strong> while refusing to step into the <strong>Agency</strong> portion of <em>Cause–Effect–Consequence–Agency</em>—constantly outsourcing their <em>Labora</em> to God. Sovereignty requires <strong>Complete 2-Step Blessed Thinking</strong> uniting two distinct cognitive algorithms:</p>
+
+        <div class="two-col">
+          <div class="card top-green">
+            <span class="card-tag" data-lang="id">Kaki Kiri · ORA · Algoritma Imanen</span>
+            <span class="card-tag" data-lang="en">Left Foot · ORA · Immanent Algorithm</span>
+            <h4 data-lang="id">Ruang Batin, Kasih Karunia &amp; Saraf Vagus</h4>
+            <h4 data-lang="en">Inner Sanctuary, Grace &amp; Vagus Nerve</h4>
+            <p data-lang="id">Mode berpikir jalur <strong>algoritma imanen</strong> bekerja di ruang dalam. Nilai diri, penerimaan, dan rasa cukup diselesaikan di dalam (<em>DONE</em>), sehingga <strong>saraf vagus</strong> tenang dan ego tidak lagi lapar pengakuan.</p>
+            <p data-lang="en">The <strong>immanent algorithm</strong> operates in the inner sanctuary. Self-worth, acceptance, and sufficiency are settled within (<em>DONE</em>), calming the <strong>vagus nerve</strong> so the ego no longer starves for validation.</p>
+            <ul>
+              <li data-lang="id">Melepas akar stres terdalam: <strong>penghakiman diri (condemnation)</strong>.</li>
+              <li data-lang="en">Releasing the deepest root of stress: <strong>self-condemnation</strong>.</li>
+              <li data-lang="id">Bekerja bukan karena panik mengejar berkat, melainkan karena sadar <strong>sudah diberkati</strong>.</li>
+              <li data-lang="en">Working not out of panic to earn favor, but from knowing we are <strong>already blessed</strong>.</li>
+            </ul>
+          </div>
+
+          <div class="card top-gold">
+            <span class="card-tag gold" data-lang="id">Kaki Kanan · LABORA · Algoritma Empiris</span>
+            <span class="card-tag gold" data-lang="en">Right Foot · LABORA · Empirical Algorithm</span>
+            <h4 data-lang="id">Peneliti yang Berjarak dengan Obyek yang Diteliti</h4>
+            <h4 data-lang="en">The Detached Researcher Observing the Field</h4>
+            <p data-lang="id">Mode berpikir jalur <strong>algoritma empiris &amp; realistis</strong>. Di lapangan bisnis dan medan VUCA, manusia mengambil <strong>jarak sehat</strong> dari masalah, uang, maupun kegagalan—membacanya secara objektif seperti seorang peneliti.</p>
+            <p data-lang="en">The <strong>empirical &amp; realistic algorithm</strong>. In business and VUCA storms, the human keeps a <strong>healthy distance</strong> from problems, money, and setbacks—reading them objectively like a researcher.</p>
+            <ul>
+              <li data-lang="id">Tidak panik saat rugi dan tidak mabuk kuasa saat untung.</li>
+              <li data-lang="en">Neither panicked in loss nor intoxicated by power in profit.</li>
+              <li data-lang="id">Mengeksekusi 3 jalur <em>Street Smart</em>: <strong>Billiard Thinking</strong>, <strong>AI LLM</strong>, &amp; <strong>Entrepreneurship</strong>.</li>
+              <li data-lang="en">Executing 3 <em>Street Smart</em> tracks: <strong>Billiard Thinking</strong>, <strong>AI LLMs</strong>, &amp; <strong>Entrepreneurship</strong>.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="sym-banner">
+          <div class="sym-node">
+            <strong>3 BOOK SMART (ORA)</strong>
+            <span data-lang="id">Algoritma Imanen · 3 Buku &amp; Saraf Vagus</span>
+            <span data-lang="en">Immanent Algorithm · 3 Books &amp; Vagus Nerve</span>
+          </div>
+          <div class="sym-arrow">&#8596;</div>
+          <div class="sym-node">
+            <strong>REALITY AUDIT</strong>
+            <span data-lang="id">Serigala Batin 5 Titik · Daud &amp; Ken Arok</span>
+            <span data-lang="en">5-Point Inner Wolf · David &amp; Ken Arok</span>
+          </div>
+          <div class="sym-arrow">&#8596;</div>
+          <div class="sym-node">
+            <strong>3 STREET SMART (LABORA)</strong>
+            <span data-lang="id">Algoritma Empiris · Biliar, AI &amp; Inovasi → Fan Li</span>
+            <span data-lang="en">Empirical Algorithm · Billiard, AI &amp; Innovation → Fan Li</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02. BOOK SMART: 3 KARTU BUKU -->
+      <section id="book-smart" class="section-block">
+        <span class="section-kicker" data-lang="id">02 · Book Smart · 3 Kartu Algoritma Imanen (Kaki Kiri ORA)</span>
+        <span class="section-kicker" data-lang="en">02 · Book Smart · 3 Immanent Algorithm Cards (Left Foot ORA)</span>
+        <h2 data-lang="id">Tiga Buku Pondasi: Dari Ketenangan Batin ke Mesin Kemungkinan</h2>
+        <h2 data-lang="en">Three Foundational Books: From Inner Rest to Possibility Engine</h2>
+
+        <div class="three-col">
+          <!-- KARTU 1 -->
+          <div class="card top-green">
+            <span class="card-tag" data-lang="id">Buku 01 · Ketenangan &amp; Rest</span>
+            <span class="card-tag" data-lang="en">Book 01 · Rest &amp; Grace</span>
+            <h4>Destined To Reign</h4>
+            <p style="font-size:13px;color:var(--muted);margin-top:-4px"><strong>Joseph Prince</strong></p>
+            <p data-lang="id">Membongkar akar terdalam stres, ketakutan, dan kelumpuhan SDM: <strong>condemnation (penghakiman diri)</strong>. Menggeser pola pikir dari <em>achieving in panic</em> menjadi <em>receiving in rest</em>.</p>
+            <p data-lang="en">Unearths the deepest root of stress, fear, and team paralysis: <strong>self-condemnation</strong>. Shifts mindset from <em>achieving in panic</em> to <em>receiving in rest</em>.</p>
+            <ul>
+              <li data-lang="id"><em>Right believing leads to right living</em> — ubah keyakinan dasar, bukan sekadar tekanan aturan.</li>
+              <li data-lang="en"><em>Right believing leads to right living</em> — transform core belief, not just rule pressure.</li>
+              <li data-lang="id"><strong>Kait Neurosains:</strong> Bebas dari rasa terancam mematikan mode <em>fight-or-flight</em> dan menyalakan saraf vagus.</li>
+              <li data-lang="en"><strong>Neuroscience Link:</strong> Freedom from threat turns off <em>fight-or-flight</em> and engages the vagus nerve.</li>
+            </ul>
+          </div>
+
+          <!-- KARTU 2 -->
+          <div class="card top-gold">
+            <span class="card-tag gold" data-lang="id">Buku 02 · Kelimpahan Modal</span>
+            <span class="card-tag gold" data-lang="en">Book 02 · Abundance</span>
+            <h4 data-lang="id">Anda Sudah Memiliki Segalanya</h4>
+            <h4 data-lang="en">You've Already Got It!</h4>
+            <p style="font-size:13px;color:var(--muted);margin-top:-4px"><strong>Andrew Wommack</strong></p>
+            <p data-lang="id">Membebaskan SDM dari penjara <strong>scarcity mentality</strong> (mentalitas serba kurang: selalu mengeluh kurang modal, kurang waktu, kurang alat) menuju <strong>abundance mentality</strong>.</p>
+            <p data-lang="en">Liberates teams from the prison of <strong>scarcity mentality</strong> (complaining of lacking budget, time, or tools) into an <strong>abundance mentality</strong>.</p>
+            <ul>
+              <li data-lang="id">Berhenti meminta sesuatu yang sebenarnya sudah ditaruh sebagai potensi dan aset di tangan kita.</li>
+              <li data-lang="en">Stop begging for what has already been placed as potential and assets in our hands.</li>
+              <li data-lang="id"><strong>Kait Lapangan:</strong> Mengubah keluhan menjadi inventarisasi aset nyata di atas meja bisnis.</li>
+              <li data-lang="en"><strong>Field Link:</strong> Turns complaints into an active inventory of real assets on the business table.</li>
+            </ul>
+          </div>
+
+          <!-- KARTU 3 -->
+          <div class="card top-green">
+            <span class="card-tag" data-lang="id">Buku 03 · Mesin Peluang</span>
+            <span class="card-tag" data-lang="en">Book 03 · Possibility Engine</span>
+            <h4>Move Ahead with Possibility Thinking</h4>
+            <p style="font-size:13px;color:var(--muted);margin-top:-4px"><strong>Robert H. Schuller</strong></p>
+            <p data-lang="id"><em>Possibility Thinking</em> bukan sekadar <em>positive thinking</em> yang pasif, melainkan kerja aktif membedah masalah untuk menemukan celah solusi nyata di tengah keterbatasan umur manusia.</p>
+            <p data-lang="en"><em>Possibility Thinking</em> is not passive <em>positive thinking</em>; it is active problem dissection to uncover real solution angles within our finite lifetime.</p>
+            <ul>
+              <li data-lang="id"><strong>Kepemimpinan 4F:</strong> <em>Frank</em> (terus terang), <em>Firm</em> (tegas), <em>Friendly</em> (ramah), <em>Fair</em> (adil).</li>
+              <li data-lang="en"><strong>4F Leadership:</strong> <em>Frank</em>, <em>Firm</em>, <em>Friendly</em>, and <em>Fair</em>.</li>
+              <li data-lang="id">Mengganti <em>impossibility habit</em> dengan keberanian mengatur probabilitas.</li>
+              <li data-lang="en">Replacing the <em>impossibility habit</em> with bold probability design.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- AKORDEON 10 PRINSIP SCHULLER -->
+        <details class="acc">
+          <summary>
+            <span data-lang="id">Buka 10 Prinsip Utama Possibility Thinking (Checklist Anti-Alasan di Rapat Bisnis)</span>
+            <span data-lang="en">Expand The 10 Commandments of Possibility Thinking (Anti-Excuse Meeting Checklist)</span>
+          </summary>
+          <ol data-lang="id">
+            <li><strong>Jangan menolak ide karena melihat kekurangannya</strong> — setiap ide besar pasti memiliki celah di awal.</li>
+            <li><strong>Jangan menolak ide karena tidak mendapat pujian</strong> — fokuslah pada dampak hasil akhirnya.</li>
+            <li><strong>Jangan menolak ide hanya karena terdengar mustahil</strong> — tugas pemikir kemungkinan adalah mencari cara mewujudkannya.</li>
+            <li><strong>Jangan menolak ide karena pikiran sudah tertutup</strong> — tetaplah terbuka terhadap sudut pandang baru.</li>
+            <li><strong>Jangan menolak ide karena terbentur aturan</strong> — cari cara legal untuk memperbarui aturan yang menghambat kemajuan baik.</li>
+            <li><strong>Jangan menolak ide karena keterbatasan sumber daya</strong> — kekurangan uang, waktu, atau tenaga bisa diatasi jika idenya kuat.</li>
+            <li><strong>Jangan menolak ide karena takut konflik</strong> — setiap gagasan baru pasti memicu gesekan.</li>
+            <li><strong>Jangan menolak ide karena berbeda dari kebiasaan lama</strong> — fleksibilitas adalah kunci pertumbuhan.</li>
+            <li><strong>Jangan menolak ide karena takut gagal</strong> — risiko adalah harga dari kemajuan.</li>
+            <li><strong>Jangan menolak ide hanya karena terlihat terlalu mudah</strong> — terkadang solusi terbaik memang sederhana.</li>
+          </ol>
+          <ol data-lang="en">
+            <li><strong>Never reject an idea because you find something wrong with it</strong> — every big idea has flaws at the start.</li>
+            <li><strong>Never reject an idea because you won't get the credit</strong> — focus on the final impact.</li>
+            <li><strong>Never reject an idea because it seems impossible</strong> — a possibility thinker's job is to find the way.</li>
+            <li><strong>Never reject an idea because your mind is already made up</strong> — stay open to new angles.</li>
+            <li><strong>Never reject an idea because it conflicts with rules</strong> — seek lawful ways to update outdated rules.</li>
+            <li><strong>Never reject an idea because of limited resources</strong> — strong ideas attract money, time, and talent.</li>
+            <li><strong>Never reject an idea because it might cause conflict</strong> — real innovation always creates friction.</li>
+            <li><strong>Never reject an idea because it differs from your habits</strong> — flexibility fuels growth.</li>
+            <li><strong>Never reject an idea because of fear of failure</strong> — risk is the price of progress.</li>
+            <li><strong>Never reject an idea because it looks too easy</strong> — sometimes the best breakthrough is simple.</li>
+          </ol>
+        </details>
+      </section>
+
+      <!-- 03. JEMBATAN KRITIS: SERIGALA BATIN -->
+      <section id="serigala-batin" class="section-block">
+        <span class="section-kicker" data-lang="id">03 · Jembatan Kritis (Reality Audit) · Rem Integritas</span>
+        <span class="section-kicker" data-lang="en">03 · Critical Bridge (Reality Audit) · Integrity Brake</span>
+        <h2 data-lang="id">Menjinakkan Serigala Batin: Dari Homo Corruptorensis ke Homo Sovereigntis</h2>
+        <h2 data-lang="en">Taming the Inner Wolf: From Homo Corruptorensis to Homo Sovereigntis</h2>
+
+        <div class="callout crimson">
+          <strong data-lang="id">Paradoks Penebusan &amp; Realitas Dunia Nyata:</strong>
+          <strong data-lang="en">The Paradox of Redemption &amp; Real-World Reality:</strong>
+          <p style="margin:6px 0 0" data-lang="id">Secara rohani, karya salib, kebangkitan, dan penebusan Kristus sudah tuntas (<em>DONE</em>). Namun di dunia nyata, manusia yang sudah ditebus itu sering kali masih terkungkung insting liar <strong>homo homini lupus</strong>—serigala batinnya belum terjinakkan. Tanpa mekanisme <em>Reality Audit</em>, kecerdasan tinggi, AI, dan kelincahan bisnis justru hanya mempertajam taring <strong>Homo Corruptorensis</strong>.</p>
+          <p style="margin:6px 0 0" data-lang="en">Spiritually, the cross, resurrection, and redemption are finished (<em>DONE</em>). Yet in everyday reality, redeemed humans often remain trapped by the wild instinct of <strong>homo homini lupus</strong>—their inner wolf untamed. Without a <em>Reality Audit</em>, high intelligence, AI, and business agility only sharpen the fangs of <strong>Homo Corruptorensis</strong>.</p>
+        </div>
+
+        <h3 data-lang="id">Tangga Evolusi Kesadaran: Ruwet → OTW Genah → Genah</h3>
+        <h3 data-lang="en">Ladder of Consciousness: Ruwet → OTW Genah → Genah</h3>
+        <div class="three-col">
+          <div class="card top-crimson">
+            <span class="card-tag crimson">Ruwet · Lupus State</span>
+            <h4>Homo Corruptorensis</h4>
+            <p data-lang="id">Masih dikendalikan insting liar <em>homo homini lupus</em>, kerakusan perut, dan syahwat bawah perut—meski mulutnya fasih berbicara soal doa dan nilai luhur.</p>
+            <p data-lang="en">Still ruled by wild <em>homo homini lupus</em> instincts, greed of the belly, and lower-belly cravings—even when fluent in prayers and noble slogans.</p>
+          </div>
+          <div class="card top-gold">
+            <span class="card-tag gold">OTW Genah · Learning</span>
+            <h4>Homo Sapiens</h4>
+            <p data-lang="id">Mulai menyalakan <em>prefrontal cortex</em> dan saraf vagusnya; sadar akan hukum sebab–akibat–konsekuensi, serta mau ditempa melalui latihan <em>readiness</em> gradual.</p>
+            <p data-lang="en">Begins engaging the <em>prefrontal cortex</em> and vagus nerve; aware of cause–effect–consequence and willing to train through gradual <em>readiness</em>.</p>
+          </div>
+          <div class="card top-green">
+            <span class="card-tag">Genah · Zì Zhǔ Zhě (自主者)</span>
+            <h4>Homo Sovereigntis</h4>
+            <p data-lang="id">Serigala batinnya sudah terjinakkan; berdaulat atas dirinya sendiri, mampu berjarak dari godaan kuasa, dan mengarahkan probabilitas hidup maupun AI secara etis.</p>
+            <p data-lang="en">Inner wolf tamed; sovereign over oneself, detached from power intoxication, and steering life's probabilities and AI with ethical integrity.</p>
+          </div>
+        </div>
+
+        <h3 data-lang="id">Dua Cermin Lintas Peradaban: Raja Daud &amp; Ken Arok</h3>
+        <h3 data-lang="en">Two Cross-Civilizational Mirrors: King David &amp; Ken Arok</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th data-lang="id">Sisi Cermin</th><th data-lang="en">Mirror Dimension</th>
+                <th data-lang="id">Raja Daud (Kacamata Abrahamic)</th><th data-lang="en">King David (Abrahamic Lens)</th>
+                <th data-lang="id">Ken Arok &amp; Ken Dedes (Nusantara)</th><th data-lang="en">Ken Arok &amp; Ken Dedes (Nusantara)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong data-lang="id">Fase Readiness</strong><strong data-lang="en">Readiness Phase</strong></td>
+                <td data-lang="id">Tuhan melatih kesiapannya secara gradual (domba → singa &amp; beruang) sebelum ditandingkan dengan Goliath.</td>
+                <td data-lang="en">God trained his readiness gradually (sheep → lion &amp; bear) before matching him against Goliath.</td>
+                <td data-lang="id">Merintis dari bawah dengan kecerdikan <em>street smart</em> membaca celah dan dinamika kekuasaan di Tumapel.</td>
+                <td data-lang="en">Rose from the bottom with sharp <em>street-smart</em> instincts reading power dynamics in Tumapel.</td>
+              </tr>
+              <tr>
+                <td><strong data-lang="id">Jebakan Bawah Perut</strong><strong data-lang="en">Lower-Belly Trap</strong></td>
+                <td data-lang="id">Setelah jadi raja di puncak nyaman, insting liar bawah perut muncul: melihat istri Uria, lalu merancang pembunuhan Uria demi mengawininya.</td>
+                <td data-lang="en">At the peak of royal comfort, wild lower-belly instinct struck: coveting Uriah's wife, orchestrating Uriah's death to marry her.</td>
+                <td data-lang="id">Terpikat Ken Dedes dan ambisi takhta, lalu membunuh Tunggul Ametung menggunakan <strong>Keris Mpu Gandring</strong> yang legendaris.</td>
+                <td data-lang="en">Captivated by Ken Dedes and throne ambition, murdering Tunggul Ametung with the legendary <strong>Kris of Mpu Gandring</strong>.</td>
+              </tr>
+              <tr>
+                <td><strong data-lang="id">Audit &amp; Pantulan</strong><strong data-lang="en">Audit &amp; Rebound</strong></td>
+                <td data-lang="id"><strong>Nabi Natan</strong> datang menegur langsung (<em>Reality Audit</em>). Ampunan ada, tetapi pantulan konsekuensi sebab–akibat tetap bergulir.</td>
+                <td data-lang="en"><strong>Prophet Nathan</strong> delivered a direct <em>Reality Audit</em>. Forgiveness stood, yet cause–effect consequences still echoed.</td>
+                <td data-lang="id">Hukum meja biliar memantul balik dengan adil: keris yang sama menuntut balas lintas generasi.</td>
+                <td data-lang="en">The fair physics of the billiard table rebounded: the very same kris triggered generational consequences.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 data-lang="id">Peta Interaktif 5 Titik Serigala Liar &amp; Poros Saraf Vagus</h3>
+        <h3 data-lang="en">Interactive Map of the 5 Wild Wolf Points &amp; Vagus Nerve Axis</h3>
+        <p data-lang="id">Klik tombol di bawah untuk membandingkan kondisi <strong>Lupus State</strong> vs. <strong>Homo Sovereigntis</strong> pada poros Kepala, Mulut, Dada, Perut, dan Bawah Perut:</p>
+        <p data-lang="en">Toggle below to compare <strong>Lupus State</strong> vs. <strong>Homo Sovereigntis</strong> along the Head, Mouth, Chest, Belly, and Lower Belly axis:</p>
+
+        <div class="lupus-toggle-bar">
+          <button type="button" class="lupus-mode-btn active-lupus" id="btnModeLupus" onclick="setAnatomyMode('lupus')">
+            <span data-lang="id">Wajah Serigala Liar (Lupus State)</span>
+            <span data-lang="en">Wild Wolf Face (Lupus State)</span>
+          </button>
+          <button type="button" class="lupus-mode-btn" id="btnModeSov" onclick="setAnatomyMode('sovereign')">
+            <span data-lang="id">Transformasi Berdaulat (Homo Sovereigntis)</span>
+            <span data-lang="en">Sovereign Transformation (Homo Sovereigntis)</span>
+          </button>
+        </div>
+        <div class="anatomy-grid" id="anatomyGrid"></div>
+      </section>
+
+      <!-- 04. STREET SMART: 3 JALUR (UPGRADED v4.0) -->
+      <section id="street-smart" class="section-block">
+        <span class="section-kicker" data-lang="id">04 · Street Smart · 3 Jalur Algoritma Empiris Berjarak (Kaki Kanan LABORA)</span>
+        <span class="section-kicker" data-lang="en">04 · Street Smart · 3 Detached Empirical Tracks (Right Foot LABORA)</span>
+        <h2 data-lang="id">Tiga Jalur Eksekusi: Billiard, AI LLM, &amp; Entrepreneurship Mindset</h2>
+        <h2 data-lang="en">Three Execution Tracks: Billiard, AI LLMs, &amp; Entrepreneurship Mindset</h2>
+
+        <div class="three-col">
+          <!-- STREET 01 -->
+          <div class="card top-gold">
+            <span class="card-tag gold" data-lang="id">Street 01 · Strategi Non-Linear</span>
+            <span class="card-tag gold" data-lang="en">Street 01 · Non-Linear Strategy</span>
+            <h4>Billiard Thinking</h4>
+            <p data-lang="id">Membongkar cara berpikir lurus 1-ke-1. Sebagai peneliti berjarak di meja probabilitas, kita menerima formasi meja, mencari <strong>bank shot</strong> &amp; <strong>spin</strong>, serta membaca meleset sebagai <em>feedback</em> fisika yang adil.</p>
+            <p data-lang="en">Dismantles rigid 1-to-1 linear thinking. As a detached researcher at the probability table, we accept the layout, calculate <strong>bank shots</strong> &amp; <strong>spin</strong>, and read misses as fair physical feedback.</p>
+            <ul>
+              <li data-lang="id">Menguasai 4 tiang: <em>Sebab–Akibat–Konsekuensi–Agensi</em>.</li>
+              <li data-lang="en">Mastering 4 pillars: <em>Cause–Effect–Consequence–Agency</em>.</li>
+            </ul>
+          </div>
+
+          <!-- STREET 02 -->
+          <div class="card top-green">
+            <span class="card-tag" data-lang="id">Street 02 · Mesin Probabilitas</span>
+            <span class="card-tag" data-lang="en">Street 02 · Probability Engine</span>
+            <h4 data-lang="id">Probabilistic Thinking × AI LLM</h4>
+            <h4 data-lang="en">Probabilistic Thinking × AI LLMs</h4>
+            <p data-lang="id">Memanfaatkan kelimpahan <strong>AI LLM apa pun</strong> (Gemini, ChatGPT, Claude, model lokal) sebagai <strong>simulator meja biliar</strong> untuk menguji 5–10 skenario pantulan bisnis dalam hitungan detik.</p>
+            <p data-lang="en">Leveraging abundant <strong>AI LLMs</strong> (Gemini, ChatGPT, Claude, local models) as <strong>billiard-table simulators</strong> to stress-test 5–10 business bank-shot scenarios in seconds.</p>
+            <ul>
+              <li data-lang="id"><strong>Aturan Kedaulatan:</strong> Jangan melempar porsi Agensi ke mesin AI!</li>
+              <li data-lang="en"><strong>Sovereignty Rule:</strong> Never outsource your Agency blindly to AI!</li>
+            </ul>
+          </div>
+
+          <!-- STREET 03 (NEW v4.0) -->
+          <div class="card top-indigo">
+            <span class="card-tag indigo" data-lang="id">Street 03 · Konversi Nilai (v4.0)</span>
+            <span class="card-tag indigo" data-lang="en">Street 03 · Value Conversion (v4.0)</span>
+            <h4 data-lang="id">Entrepreneurship &amp; Innovator Mindset</h4>
+            <h4 data-lang="en">Entrepreneurship &amp; Innovator Mindset</h4>
+            <p data-lang="id">Membongkar <em>employee thinking</em> pasif menuju <strong>ownership (intrapreneurship)</strong>. Mengonversi sudut biliar &amp; simulasi AI menjadi produk, efisiensi proses, dan arus kas nyata bagi skala bisnis.</p>
+            <p data-lang="en">Dismantling passive <em>employee thinking</em> into <strong>ownership (intrapreneurship)</strong>. Converting billiard angles &amp; AI simulations into products, process efficiency, and real cash flow.</p>
+            <ul>
+              <li data-lang="id">Berani bereksperimen cepat: <em>Action → Calibration → Repetition</em>.</li>
+              <li data-lang="en">Bold rapid experimentation: <em>Action → Calibration → Repetition</em>.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- MATRIKS GEMPUR VUCA -->
+        <h3 data-lang="id">Matriks Gempur VUCA: Algoritma Empiris Berjarak di Lapangan</h3>
+        <h3 data-lang="en">Conquering VUCA Matrix: Detached Empirical Algorithm in Action</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>VUCA</th>
+                <th data-lang="id">Jebakan Bangunan Lama</th><th data-lang="en">Old Structure Trap</th>
+                <th data-lang="id">Gempuran 3 Street Smart (Billiard × AI LLM × Entrepreneurship)</th><th data-lang="en">3-Track Street Smart Strike (Billiard × AI LLM × Entrepreneurship)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>V · Volatility</strong></td>
+                <td data-lang="id">Panik saat pasar berubah mendadak; <em>opening</em> gegabah sehingga kendali pindah ke lawan.</td>
+                <td data-lang="en">Panic during rapid shifts; rushed opening surrenders control to competitors.</td>
+                <td data-lang="id"><strong>Tiang SEBAB:</strong> Ambil jarak peneliti, tenangkan saraf vagus, terima formasi meja, lakukan <em>opening</em> presisi.</td>
+                <td data-lang="en"><strong>CAUSE Pillar:</strong> Take researcher distance, calm the vagus nerve, accept table layout, execute a precise opening.</td>
+              </tr>
+              <tr>
+                <td><strong>U · Uncertainty</strong></td>
+                <td data-lang="id">Lumpuh takut salah (<em>analysis paralysis</em>) dan dihantui <em>condemnation</em>.</td>
+                <td data-lang="en">Paralyzed by fear of error and haunted by self-condemnation.</td>
+                <td data-lang="id"><strong>Tiang KONSEKUENSI:</strong> Uji skenario di AI LLM; jalankan eksperimen kecil (<em>innovator mindset</em>) &amp; kalibrasi data.</td>
+                <td data-lang="en"><strong>CONSEQUENCE Pillar:</strong> Stress-test scenarios in AI LLM; run lean experiments (<em>innovator mindset</em>) &amp; calibrate data.</td>
+              </tr>
+              <tr>
+                <td><strong>C · Complexity</strong></td>
+                <td data-lang="id">Berpikir lurus 1-ke-1 (<em>impossibility habit</em>); terhalang sedikit langsung menyerah.</td>
+                <td data-lang="en">Linear 1-to-1 habit; gives up the moment the straight lane is blocked.</td>
+                <td data-lang="id"><strong>Tiang AKIBAT:</strong> Pakai <em>Possibility Thinking</em>, <em>bank shot</em> biliar, dan kecerdikan <em>néng (能)</em> untuk terobosan proses.</td>
+                <td data-lang="en"><strong>EFFECT Pillar:</strong> Apply <em>Possibility Thinking</em>, billiard <em>bank shots</em>, and <em>néng (能)</em> for process breakthroughs.</td>
+              </tr>
+              <tr>
+                <td><strong>A · Ambiguity</strong></td>
+                <td data-lang="id"><em>Employee thinking</em> pasif; hanya jadi "bola warna" yang disodok ego <em>Homo Homini Lupus</em>.</td>
+                <td data-lang="en">Passive <em>employee thinking</em>; becomes an object ball knocked around by others' egos.</td>
+                <td data-lang="id"><strong>Tiang AGENSI:</strong> Pegang stik sebagai <em>problem owner</em> (<em>Homo Sovereigntis</em>) dengan kepemimpinan <strong>4F</strong> &amp; <em>readiness</em> aman.</td>
+                <td data-lang="en"><strong>AGENCY Pillar:</strong> Hold the cue as a <em>problem owner</em> (<em>Homo Sovereigntis</em>) with <strong>4F</strong> leadership &amp; safe readiness.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 05. MAHKOTA BUKTI SEJARAH: FAN LI / TAO ZHU GONG (NEW v4.0) -->
+      <section id="fan-li" class="section-block">
+        <span class="section-kicker" data-lang="id">05 · Mahkota Bukti Sejarah · Layer Baru v4.0</span>
+        <span class="section-kicker" data-lang="en">05 · Historical Crown Proof · New v4.0 Layer</span>
+        <h2 data-lang="id">Fan Li (Tao Zhu Gong): Si Manusia Trifibi &amp; Bukti Puncak Homo Sovereigntis</h2>
+        <h2 data-lang="en">Fan Li (Tao Zhu Gong): The Triphibian Sovereign &amp; Ultimate Proof</h2>
+
+        <div class="crown-hero">
+          <h3 data-lang="id">Antitesis Lupus State: 3 Alam, 3× Kaya, 3× Hibah, &amp; Mulai Lagi dari Nol</h3>
+          <h3 data-lang="en">Antithesis of Lupus State: 3 Realms, 3× Wealth, 3× Given Away, Rebuilt from Zero</h3>
+          <p data-lang="id">Jika <strong>Raja Daud</strong> dan <strong>Ken Arok</strong> menjadi cermin betapa mudahnya manusia tumbang di puncak kekuasaan saat kehilangan jarak terhadap insting bawah perutnya, maka <strong>Fan Li — Tao Zhu Gong</strong> adalah bukti sejarah bahwa <strong>Algoritma Imanen (ORA)</strong> dan <strong>Algoritma Empiris Berjarak (LABORA)</strong> benar-benar bisa dihidupi secara utuh.</p>
+          <p data-lang="en">If <strong>King David</strong> and <strong>Ken Arok</strong> mirror how easily humans fall at peak power when losing distance from lower-belly instincts, then <strong>Fan Li — Tao Zhu Gong</strong> is historical proof that the <strong>Immanent Algorithm (ORA)</strong> and <strong>Detached Empirical Algorithm (LABORA)</strong> can be lived out completely.</p>
+          <div class="cycle-pills">
+            <span class="cycle-pill" data-lang="id">Ranah 1: Militer &amp; Kenegaraan</span>
+            <span class="cycle-pill" data-lang="en">Realm 1: Military &amp; Statecraft</span>
+            <span class="cycle-pill" data-lang="id">Ranah 2: Sipil &amp; Niaga (3× Kaya · 3× Hibah)</span>
+            <span class="cycle-pill" data-lang="en">Realm 2: Commerce (3× Wealth · 3× Given Away)</span>
+            <span class="cycle-pill" data-lang="id">Ranah 3: Idea (12 Prinsip Néng · 能)</span>
+            <span class="cycle-pill" data-lang="en">Realm 3: Ideas (12 Néng Principles · 能)</span>
+          </div>
+        </div>
+
+        <div class="three-col">
+          <div class="card top-indigo">
+            <span class="card-tag indigo" data-lang="id">Alam 01 · Militer &amp; Negara</span>
+            <span class="card-tag indigo" data-lang="en">Realm 01 · Military &amp; State</span>
+            <h4 data-lang="id">Tahu Kapan Menunggangi Ombak &amp; Kapan Menepi</h4>
+            <h4 data-lang="en">Knowing When to Ride the Wave &amp; When to Step Back</h4>
+            <p data-lang="id">Merancang strategi jangka panjang yang membawa Negara Yue menaklukkan Negara Wu, lalu <strong>sengaja mundur dari puncak jabatan</strong> sebelum dimangsa intrik politik istana.</p>
+            <p data-lang="en">Architected the long-term strategy that led State of Yue to defeat Wu, then <strong>deliberately resigned at peak power</strong> before court intrigue could devour him.</p>
+            <ul>
+              <li data-lang="id">Serigala batin terjinakkan: tidak mabuk kuasa seperti <em>Homo Corruptorensis</em>.</li>
+              <li data-lang="en">Inner wolf tamed: immune to the power intoxication of <em>Homo Corruptorensis</em>.</li>
+            </ul>
+          </div>
+
+          <div class="card top-gold">
+            <span class="card-tag gold" data-lang="id">Alam 02 · Sipil &amp; Niaga</span>
+            <span class="card-tag gold" data-lang="en">Realm 02 · Civic &amp; Commerce</span>
+            <h4 data-lang="id">Siklus Entrepreneurial Teruji 3 Kali dari Nol</h4>
+            <h4 data-lang="en">Entrepreneurial Cycle Proven 3 Times from Zero</h4>
+            <p data-lang="id"><strong>3 kali membangun kekayaan raksasa, 3 kali menghibahkannya</strong> kepada sesama, lalu memulai lagi siklus <em>entrepreneurship</em> dari awal hingga kaya kembali.</p>
+            <p data-lang="en"><strong>Built immense wealth 3 times, gave it all away 3 times</strong> to the community, then restarted the entrepreneurial cycle from zero and rebuilt wealth again.</p>
+            <ul>
+              <li data-lang="id">Bukti <em>Abundance Mentality</em> &amp; algoritma empiris yang bisa direplikasi—bukan sekadar hoki!</li>
+              <li data-lang="en">Proof of <em>Abundance Mentality</em> &amp; a replicable empirical algorithm—not mere luck!</li>
+            </ul>
+          </div>
+
+          <div class="card top-green">
+            <span class="card-tag" data-lang="id">Alam 03 · Ranah Idea</span>
+            <span class="card-tag" data-lang="en">Realm 03 · Realm of Ideas</span>
+            <h4 data-lang="id">Warisan 12 Prinsip Bisnis Tao Zhu Gong (能)</h4>
+            <h4 data-lang="en">Legacy of Tao Zhu Gong's 12 Business Principles (能)</h4>
+            <p data-lang="id">Menyuling seluruh pengalaman militer dan niaganya menjadi <strong>12 Prinsip Bisnis</strong> yang seluruhnya diawali kata <strong>néng (能)</strong>—sebagai kompas abadi lintas generasi.</p>
+            <p data-lang="en">Distilled his military and commercial mastery into <strong>12 Business Principles</strong> all anchored by <strong>néng (能)</strong>—an enduring compass across generations.</p>
+            <ul>
+              <li data-lang="id">Dari <em>néng shí rén</em> (baca watak), <em>néng zhěng dùn</em> (tata rapi), hingga <em>néng zhī jī</em> (baca momentum).</li>
+              <li data-lang="en">From <em>néng shí rén</em> (read character), <em>néng zhěng dùn</em> (organize), to <em>néng zhī jī</em> (read timing).</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06. 5 BABAK VIDEO LOKAL -->
+      <section id="babak-video" class="section-block">
+        <span class="section-kicker" data-lang="id">06 · 5 Babak Visual · Jangkar Video Lokal (Folder yang Sama)</span>
+        <span class="section-kicker" data-lang="en">06 · 5 Visual Acts · Local Video Anchors (Same Folder)</span>
+        <h2 data-lang="id">Alur 5 Babak: Dari Salah Opening hingga Menunggangi Ombak</h2>
+        <h2 data-lang="en">5-Act Journey: From Flawed Opening to Riding the Wave</h2>
+
+        <!-- BABAK 1 -->
+        <div class="video-chapter">
+          <div>
+            <div class="video-meta" data-lang="id">Babak 1 · Kesadaran Awal &amp; Homo Homini Lupus</div>
+            <div class="video-meta" data-lang="en">Act 1 · Initial Awareness &amp; Homo Homini Lupus</div>
+            <h3 data-lang="id">Opening yang Salah, Giliran Berpindah ke Lawan</h3>
+            <h3 data-lang="en">A Flawed Opening Surrenders the Turn</h3>
+            <p class="video-quote" data-lang="id">“Salah opening, giliran pindah ke lawan.”</p>
+            <p class="video-quote" data-lang="en">“Miss the opening break, and control passes to your rival.”</p>
+            <p data-lang="id">Di pasar yang kompetitif, langkah pembuka yang panik (amigdala aktif) atau <em>prompt</em> AI tanpa konteks langsung menyerahkan kendali. Pijakan <strong>Destined To Reign</strong> mengajak kita memulai dari ketenangan imanen, bukan kepanikan.</p>
+            <p data-lang="en">In a competitive arena, a panicked opening (amygdala hijack) or context-free AI prompt hands over control. <strong>Destined To Reign</strong> anchors us to begin from immanent calm, not panic.</p>
+          </div>
+          <div class="video-player-box">
+            <video controls preload="metadata"><source src="video_5.mp4" type="video/mp4"></video>
+            <div class="video-file-bar"><span>video_5.mp4</span><a href="video_5.mp4" target="_blank" rel="noopener">&#9654; Buka</a></div>
+          </div>
+        </div>
+
+        <!-- BABAK 2 -->
+        <div class="video-chapter">
+          <div>
+            <div class="video-meta" data-lang="id">Babak 2 · Saklar Saraf Vagus &amp; Ketertiban Empiris</div>
+            <div class="video-meta" data-lang="en">Act 2 · Vagus Nerve Switch &amp; Empirical Order</div>
+            <h3 data-lang="id">Kerumitan dan Kompleksitas Diatasi oleh Kemahiran</h3>
+            <h3 data-lang="en">Complexity Is Untangled by Mastery</h3>
+            <p class="video-quote" data-lang="id">“Kerumitan dan kompleksitas diatasi oleh kemahiran.”</p>
+            <p class="video-quote" data-lang="en">“Tangled complexity is solved by disciplined mastery.”</p>
+            <p data-lang="id">Ketika bola saling mengunci, kepanikan memperburuk posisi. Menenangkan <strong>saraf vagus</strong> menyalakan kembali <em>prefrontal cortex</em> agar peneliti berjarak mampu mengurai masalah satu per satu (<strong>Ruwet → OTW Genah</strong>).</p>
+            <p data-lang="en">When balls lock together, panic worsens the lie. Calming the <strong>vagus nerve</strong> reactivates the <em>prefrontal cortex</em> so the detached researcher untangles complexity step by step (<strong>Ruwet → OTW Genah</strong>).</p>
+          </div>
+          <div class="video-player-box">
+            <video controls preload="metadata"><source src="video_4.mp4" type="video/mp4"></video>
+            <div class="video-file-bar"><span>video_4.mp4</span><a href="video_4.mp4" target="_blank" rel="noopener">&#9654; Buka</a></div>
+          </div>
+        </div>
+
+        <!-- BABAK 3 -->
+        <div class="video-chapter">
+          <div>
+            <div class="video-meta" data-lang="id">Babak 3 · Possibility Thinking, Innovator Mindset &amp; Néng (能)</div>
+            <div class="video-meta" data-lang="en">Act 3 · Possibility Thinking, Innovator Mindset &amp; Néng (能)</div>
+            <h3 data-lang="id">Di Atas Mahir Ada Neng (Out of the Box)</h3>
+            <h3 data-lang="en">Beyond Mastery Lies Néng (Out of the Box)</h3>
+            <p class="video-quote" data-lang="id">“Melampaui mahir ada Out of The Box — hanya Tuhan dan dia yang tahu arah bolanya.”</p>
+            <p class="video-quote" data-lang="en">“Beyond mastery lies Out of the Box — only God and the player know the ball's path.”</p>
+            <p data-lang="id">Saat jalur lurus buntu, kecerdikan <strong>néng (能)</strong> dari 12 Prinsip Bisnis Tao Zhu Gong bertemu <strong>Possibility Thinking</strong>, <strong>Innovator Mindset</strong>, dan simulasi AI LLM untuk menemukan sudut pantulan tak terduga.</p>
+            <p data-lang="en">When the straight path closes, <strong>néng (能)</strong> from Tao Zhu Gong's 12 Business Principles meets <strong>Possibility Thinking</strong>, <strong>Innovator Mindset</strong>, and AI LLM simulation to unlock unexpected bank-shot angles.</p>
+          </div>
+          <div class="video-player-box">
+            <video controls preload="metadata"><source src="video_3.mp4" type="video/mp4"></video>
+            <div class="video-file-bar"><span>video_3.mp4</span><a href="video_3.mp4" target="_blank" rel="noopener">&#9654; Buka</a></div>
+          </div>
+        </div>
+
+        <!-- BABAK 4 -->
+        <div class="video-chapter">
+          <div>
+            <div class="video-meta" data-lang="id">Babak 4 · Abundance Mentality &amp; Konversi Nilai Bisnis</div>
+            <div class="video-meta" data-lang="en">Act 4 · Abundance Mentality &amp; Business Value Conversion</div>
+            <h3 data-lang="id">Kemahiran yang Siap, Memakan Semua Peluang</h3>
+            <h3 data-lang="en">Prepared Mastery Sweeps Every Opportunity</h3>
+            <p class="video-quote" data-lang="id">“Kemahiran yang siap, memakan semua peluang.”</p>
+            <p class="video-quote" data-lang="en">“Readiness sweeps every open ball on the table.”</p>
+            <p data-lang="id">Pijakan <strong>Anda Sudah Memiliki Segalanya</strong> (Wommack) bertemu <strong>Entrepreneurship Mindset</strong>: ketika mentalitas kelimpahan bertemu sistem kerja yang siap dan serigala batin terjinakkan, peluang bisnis disapu bersih menjadi arus kas nyata.</p>
+            <p data-lang="en">Anchored in <strong>You've Already Got It</strong> (Wommack) meeting <strong>Entrepreneurship Mindset</strong>: when abundance meets prepared systems and a tamed inner wolf, opportunities convert cleanly into real cash flow.</p>
+          </div>
+          <div class="video-player-box">
+            <video controls preload="metadata"><source src="video_2.mp4" type="video/mp4"></video>
+            <div class="video-file-bar"><span>video_2.mp4</span><a href="video_2.mp4" target="_blank" rel="noopener">&#9654; Buka</a></div>
+          </div>
+        </div>
+
+        <!-- BABAK 5 -->
+        <div class="video-chapter">
+          <div>
+            <div class="video-meta" data-lang="id">Babak 5 · Kedaulatan Fan Li (Homo Sovereigntis) di Tengah VUCA</div>
+            <div class="video-meta" data-lang="en">Act 5 · Fan Li's Sovereignty (Homo Sovereigntis) Amidst VUCA</div>
+            <h3 data-lang="id">Inilah NENG yang Sesungguhnya: OMBAK</h3>
+            <h3 data-lang="en">This Is True NÉNG: THE WAVE</h3>
+            <p class="video-quote" data-lang="id">“Risiko ditanggulangi readiness yang safety.”</p>
+            <p class="video-quote" data-lang="en">“Risk is mastered through safe, disciplined readiness.”</p>
+            <p data-lang="id">Meja biliar hanyalah ruang latihan menghadapi samudra VUCA. Seperti <strong>Fan Li (Tao Zhu Gong)</strong> yang berdaulat di 3 alam, <strong>Homo Sovereigntis (Genah)</strong> tahu kapan menunggangi ombak perubahan dengan <em>readiness</em> aman dan kapan menepi dengan tenang.</p>
+            <p data-lang="en">The billiard table is training for the VUCA ocean. Like <strong>Fan Li (Tao Zhu Gong)</strong> sovereign across 3 realms, <strong>Homo Sovereigntis (Genah)</strong> knows when to ride the wave with safe readiness and when to step ashore calmly.</p>
+          </div>
+          <div class="video-player-box">
+            <video controls preload="metadata"><source src="video_1.mp4" type="video/mp4"></video>
+            <div class="video-file-bar"><span>video_1.mp4</span><a href="video_1.mp4" target="_blank" rel="noopener">&#9654; Buka</a></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 07. RUNDOWN 1/2 HARI -->
+      <section id="rundown" class="section-block">
+        <span class="section-kicker" data-lang="id">07 · Jadwal Pelaksanaan ½ Hari (±3,5 Jam · 26 Peserta)</span>
+        <span class="section-kicker" data-lang="en">07 · Half-Day Schedule (±3.5 Hours · 26 Participants)</span>
+        <h2 data-lang="id">Rundown Workshop Realizing Ora Et Labora</h2>
+        <h2 data-lang="en">Realizing Ora Et Labora Workshop Rundown</h2>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th data-lang="id">Sesi &amp; Durasi</th><th data-lang="en">Session &amp; Duration</th>
+                <th data-lang="id">Fokus Materi &amp; Aktivitas</th><th data-lang="en">Core Focus &amp; Activity</th>
+                <th data-lang="id">Luaran Terukur</th><th data-lang="en">Measurable Output</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>01 · Pre-Test</strong><br>(20 mnt)</td>
+                <td data-lang="id">Audit Awal 26 SDM + Membongkar Bangunan Lama (<em>Ora tanpa Labora</em>) &amp; Algoritma Imanen vs. Empiris.</td>
+                <td data-lang="en">Initial 26-Staff Audit + Dismantling Old Structure (<em>Ora without Labora</em>) &amp; Immanent vs. Empirical.</td>
+                <td data-lang="id">Skor <em>Before</em> 6 indikator mindset.</td>
+                <td data-lang="en">Baseline <em>Before</em> scores on 6 indicators.</td>
+              </tr>
+              <tr>
+                <td><strong>02 · Book Smart</strong><br>(35 mnt)</td>
+                <td data-lang="id">Kaki Kiri ORA: 3 Buku (Prince, Wommack, Schuller) + Saklar Saraf Vagus &amp; 10 Prinsip.</td>
+                <td data-lang="en">Left Foot ORA: 3 Books (Prince, Wommack, Schuller) + Vagus Nerve Switch &amp; 10 Principles.</td>
+                <td data-lang="id">Paham <em>Blessed Thinking</em> &amp; 4F Leadership.</td>
+                <td data-lang="en">Grasp of <em>Blessed Thinking</em> &amp; 4F Leadership.</td>
+              </tr>
+              <tr>
+                <td><strong>03 · Reality Audit</strong><br>(35 mnt)</td>
+                <td data-lang="id">Menjinakkan Serigala Batin: Cermin Daud &amp; Ken Arok + Peta 5 Titik <em>Lupus State</em>.</td>
+                <td data-lang="en">Taming the Inner Wolf: David &amp; Ken Arok Mirrors + 5-Point <em>Lupus State</em> Map.</td>
+                <td data-lang="id">Deteksi celah integritas pribadi &amp; tim.</td>
+                <td data-lang="en">Personal &amp; team integrity gap audit.</td>
+              </tr>
+              <tr>
+                <td><strong>04 · 3 Street Smart</strong><br>(50 mnt)</td>
+                <td data-lang="id">Kaki Kanan LABORA: Billiard Thinking + Demo AI LLM + <strong>Entrepreneurship &amp; Innovator Mindset</strong> + Matriks VUCA.</td>
+                <td data-lang="en">Right Foot LABORA: Billiard Thinking + AI LLM Demo + <strong>Entrepreneurship &amp; Innovator Mindset</strong> + VUCA Matrix.</td>
+                <td data-lang="id">3 skenario <em>bank shot</em> + 1 ide inovasi per tim.</td>
+                <td data-lang="en">3 <em>bank-shot</em> scenarios + 1 innovation pitch/team.</td>
+              </tr>
+              <tr>
+                <td><strong>05 · Fan Li &amp; 5 Video</strong><br>(45 mnt)</td>
+                <td data-lang="id">Mahkota Bukti <strong>Fan Li (Tao Zhu Gong)</strong> Si Manusia Trifibi + Bedah <code>video_5.mp4</code> s.d. <code>video_1.mp4</code>.</td>
+                <td data-lang="en">Historical Proof <strong>Fan Li (Tao Zhu Gong)</strong> the Triphibian + Debrief <code>video_5.mp4</code> to <code>video_1.mp4</code>.</td>
+                <td data-lang="id">Jangkar visual <em>readiness</em> &amp; siklus <em>entrepreneurial</em>.</td>
+                <td data-lang="en">Visual anchor for readiness &amp; entrepreneurial cycles.</td>
+              </tr>
+              <tr>
+                <td><strong>06 · Post-Test &amp; Aksi</strong><br>(25 mnt)</td>
+                <td data-lang="id">Pengisian <em>After-Test</em> 26 SDM (6 indikator) + Komitmen Aksi 30 Hari untuk skala bisnis.</td>
+                <td data-lang="en">26-Staff <em>After-Test</em> (6 indicators) + 30-Day Action Commitment for business scaling.</td>
+                <td data-lang="id">Laporan <em>Delta Shifting</em> &amp; Rencana Aksi.</td>
+                <td data-lang="en"><em>Delta Shifting</em> Report &amp; Action Plan.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 08. SIMULATOR BEFORE-AFTER (6 INDIKATOR) -->
+      <section id="simulator" class="section-block">
+        <span class="section-kicker" data-lang="id">08 · Evaluasi Terukur · 26 Peserta · 6 Indikator Utuh</span>
+        <span class="section-kicker" data-lang="en">08 · Measurable Evaluation · 26 Participants · 6 Complete Indicators</span>
+        <h2 data-lang="id">Simulator Before–After Mindset Test (ORA, Serigala Batin, &amp; 3 Street Smart)</h2>
+        <h2 data-lang="en">Before–After Mindset Test Simulator (ORA, Inner Wolf, &amp; 3 Street Smart)</h2>
+
+        <div class="sim-box">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px">
+            <p style="margin:0;font-size:14.5px;color:var(--muted)" data-lang="id">Geser skala (1.0 – 5.0) untuk mensimulasikan rata-rata pergeseran 26 SDM sebelum dan sesudah pelatihan:</p>
+            <p style="margin:0;font-size:14.5px;color:var(--muted)" data-lang="en">Adjust sliders (1.0 – 5.0) to simulate average mindset shifting across 26 staff before and after the workshop:</p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <button type="button" class="btn" onclick="applyTargetSim()"><span data-lang="id">Simulasi Target 26 SDM</span><span data-lang="en">Simulate 26-Staff Target</span></button>
+              <button type="button" class="btn light" onclick="resetSim()"><span data-lang="id">Reset Default</span><span data-lang="en">Reset Default</span></button>
+            </div>
+          </div>
+
+          <div class="sim-grid" id="simGrid"></div>
+
+          <div class="sim-results">
+            <div class="kpi">
+              <div class="kpi-label" data-lang="id">Rata-Rata Before</div><div class="kpi-label" data-lang="en">Average Before</div>
+              <div class="kpi-val" id="kpiBefore">2.25</div>
+            </div>
+            <div class="kpi">
+              <div class="kpi-label" data-lang="id">Rata-Rata After</div><div class="kpi-label" data-lang="en">Average After</div>
+              <div class="kpi-val" id="kpiAfter">4.42</div>
+            </div>
+            <div class="kpi">
+              <div class="kpi-label">Delta / Shifting</div>
+              <div class="kpi-val" id="kpiDelta">+2.17 (+96%)</div>
+            </div>
+            <div class="kpi">
+              <div class="kpi-label" data-lang="id">Status Kesiapan</div><div class="kpi-label" data-lang="en">Readiness Status</div>
+              <div class="kpi-val" id="kpiStatus" style="font-size:16px;padding-top:5px">GENAH · READY</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 09. REFERENSI -->
+      <section id="referensi" class="section-block">
+        <span class="section-kicker" data-lang="id">09 · Pustaka &amp; Tautan Rujukan</span>
+        <span class="section-kicker" data-lang="en">09 · References &amp; Source Links</span>
+        <h2 data-lang="id">Daftar Buku, Tokoh Sejarah, Kerangka &amp; Video Rujukan</h2>
+        <h2 data-lang="en">Books, Historical Figures, Frameworks &amp; Reference Videos</h2>
+
+        <div class="two-col">
+          <div class="card">
+            <h4 data-lang="id">3 Buku &amp; Landasan Kerangka</h4>
+            <h4 data-lang="en">3 Books &amp; Core Frameworks</h4>
+            <ul>
+              <li><strong>Joseph Prince</strong> — <em>Destined To Reign: The Secret to Effortless Success, Wholeness and Victorious Living</em>.</li>
+              <li><strong>Andrew Wommack</strong> — <em>Anda Sudah Memiliki Segalanya (You've Already Got It!)</em>.</li>
+              <li><strong>Robert H. Schuller</strong> — <em>Move Ahead with Possibility Thinking</em>.</li>
+              <li><strong>Fan Li (Tao Zhu Gong · 陶朱公)</strong> — <em>12 Prinsip Bisnis Tao Zhu Gong (能 · Néng)</em> &amp; Siklus Manusia Trifibi (3× Kaya · 3× Hibah).</li>
+              <li><strong>Go, K. T. (2026)</strong> — <em>Ruwet, OTW Genah, Genah: A Triadic Framework of Human Self-Coherence</em>. Zenodo. <a href="https://doi.org/10.5281/zenodo.19002243" target="_blank" rel="noopener">doi.org/10.5281/zenodo.19002243</a></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4 data-lang="id">7 Tautan YouTube Shorts (Olahan video_1–video_5.mp4)</h4>
+            <h4 data-lang="en">7 YouTube Shorts Links (Source for video_1–video_5.mp4)</h4>
+            <ul>
+              <li><code>video_5.mp4</code> (Opening): <a href="https://www.youtube.com/shorts/AXexQUh0o6A" target="_blank" rel="noopener">AXexQUh0o6A</a></li>
+              <li><code>video_4.mp4</code> (Kemahiran): <a href="https://www.youtube.com/shorts/e6oQqKgV1zE" target="_blank" rel="noopener">e6oQqKgV1zE</a></li>
+              <li><code>video_3.mp4</code> (Neng / Out of the Box): <a href="https://www.youtube.com/shorts/dLWnFxurkP4" target="_blank" rel="noopener">dLWnFxurkP4</a> · <a href="https://www.youtube.com/shorts/-XQTzZ8KuBk" target="_blank" rel="noopener">-XQTzZ8KuBk</a></li>
+              <li><code>video_2.mp4</code> (Peluang): <a href="https://www.youtube.com/shorts/318tnXfN6bE" target="_blank" rel="noopener">318tnXfN6bE</a></li>
+              <li><code>video_1.mp4</code> (Ombak): <a href="https://www.youtube.com/shorts/ZNUIOnooE9c" target="_blank" rel="noopener">ZNUIOnooE9c</a> · <a href="https://www.youtube.com/shorts/lRhPDQL2vgE" target="_blank" rel="noopener">lRhPDQL2vgE</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="endmark">ORA ET LABORA · GENAH!</div>
+      </section>
+
+    </div>
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap">
+    <div>
+      <strong>Workshop Realizing Ora Et Labora — v4.0 (Bilingual ID / EN)</strong><br>
+      <span data-lang="id">Pembicara: <strong>Bagong Setya — Shunda Depok</strong> · Gagasan: <strong>Narasumber Anonim</strong></span>
+      <span data-lang="en">Speaker: <strong>Bagong Setya — Shunda Depok</strong> · Concept: <strong>Anonymous Contributor</strong></span>
+    </div>
+    <div>
+      <span data-lang="id">Simpan <code>video_1.mp4</code> s.d. <code>video_5.mp4</code> di folder yang sama dengan berkas HTML ini.</span>
+      <span data-lang="en">Keep <code>video_1.mp4</code> through <code>video_5.mp4</code> in the same folder as this HTML file.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+let currentLang = 'id';
+let currentSlide = 0;
+let anatomyMode = 'lupus';
+
+const slides = [
+  {
+    id: {
+      kicker: "Slide 01 · Pembuka Workshop v4.0",
+      title: "Workshop Realizing Ora Et Labora",
+      sub: "Simetri Utuh: 3 Book Smart (Algoritma Imanen) ↔ Reality Audit (5 Titik Serigala Batin) ↔ 3 Street Smart (Algoritma Empiris) → Fan Li.",
+      cards: [
+        { h: "Pembicara", b: "Bagong Setya — Shunda Depok" },
+        { h: "Gagasan & Arsitektur", b: "Narasumber Anonim (tidak bersedia disebutkan namanya)" },
+        { h: "Target Luaran", b: "Shifting mindset 26 SDM (Before–After Test 6 Indikator) untuk skala bisnis." }
+      ]
+    },
+    en: {
+      kicker: "Slide 01 · Workshop Opening v4.0",
+      title: "Realizing Ora Et Labora Workshop",
+      sub: "Full Symmetry: 3 Book Smart (Immanent) ↔ Reality Audit (5-Point Inner Wolf) ↔ 3 Street Smart (Empirical) → Fan Li.",
+      cards: [
+        { h: "Speaker", b: "Bagong Setya — Shunda Depok" },
+        { h: "Concept & Architecture", b: "Anonymous Contributor" },
+        { h: "Target Outcome", b: "Measurable mindset shifting for 26 staff (6-Indicator Before–After Test)." }
+      ]
+    }
+  },
+  {
+    id: {
+      kicker: "Slide 02 · Epistemologi v4.0 (Imanen vs. Empiris)",
+      title: "Dua Algoritma Gerak: Kaki Kiri ORA × Kaki Kanan LABORA",
+      sub: "Membongkar Bangunan Lama ('Ora tanpa Labora') dengan 2 mode berpikir yang saling mengunci.",
+      cards: [
+        { h: "ORA · Algoritma Imanen", b: "Bekerja di ruang dalam: nilai diri & rasa cukup selesai di dalam (DONE), saraf vagus tenang." },
+        { h: "LABORA · Algoritma Empiris", b: "Menjadi peneliti yang berjarak dengan obyek yang diteliti—dingin, objektif, tak mabuk untung/rugi." },
+        { h: "Kunci Keseimbangan", b: "Justru karena algoritma imanen beres, manusia sanggup mengambil jarak empiris di medan VUCA." }
+      ]
+    },
+    en: {
+      kicker: "Slide 02 · Epistemology v4.0 (Immanent vs. Empirical)",
+      title: "Two Algorithms: Left Foot ORA × Right Foot LABORA",
+      sub: "Dismantling the Old Structure ('Ora without Labora') with two interlocking cognitive modes.",
+      cards: [
+        { h: "ORA · Immanent Algorithm", b: "Operates within: self-worth & sufficiency are settled (DONE), calming the vagus nerve." },
+        { h: "LABORA · Empirical Algorithm", b: "Becoming a detached researcher observing the field—objective, unshaken by gain or loss." },
+        { h: "Key Balance", b: "Only when the immanent algorithm is settled can humans keep healthy empirical distance in VUCA." }
+      ]
+    }
+  },
+  {
+    id: {
+      kicker: "Slide 03 · Neurosains & Saraf Vagus",
+      title: "Saklar Biologis: Fight-or-Flight vs. Vagal Calm",
+      sub: "Keluar dari scarcity mentality bukan sekadar sugesti—ia adalah saklar saraf nyata di tubuh manusia.",
+      cards: [
+        { h: "Mode Simpatis (Panik)", b: "Rasa kurang & penghakiman diri menyalakan amigdala → tunnel vision → otak buntu." },
+        { h: "Aktivasi Saraf Vagus", b: "Ketenangan kasih karunia & syukur mengirim sinyal aman → detak jantung stabil." },
+        { h: "Prefrontal Cortex Menyala", b: "Pusat strategi, logika peneliti berjarak, dan Possibility Thinking terbuka lebar." }
+      ]
+    },
+    en: {
+      kicker: "Slide 03 · Neuroscience & Vagus Nerve",
+      title: "Biological Switch: Fight-or-Flight vs. Vagal Calm",
+      sub: "Escaping scarcity is not mere positive slogans—it is a real biological nerve switch.",
+      cards: [
+        { h: "Sympathetic Mode (Panic)", b: "Scarcity & self-condemnation trigger the amygdala → tunnel vision → blocked thinking." },
+        { h: "Vagus Nerve Activation", b: "Grace, rest, and gratitude send safety signals → heart rate steadies." },
+        { h: "Prefrontal Cortex Online", b: "The hub of strategy, detached research, and Possibility Thinking opens wide." }
+      ]
+    }
+  },
+  {
+    id: {
+      kicker: "Slide 04 · Book Smart (3 Kartu Buku)",
+      title: "3 Anak Tangga Kaki Kiri (ORA / Blessed Thinking)",
+      sub: "Sintesis 3 buku yang mengunci algoritma imanen dari akar batin hingga aksi peluang.",
+      cards: [
+        { h: "1. Destined To Reign (J. Prince)", b: "Hapus condemnation; bekerja dari posisi Rest & Right Believing." },
+        { h: "2. Anda Sudah Memiliki Segalanya", b: "Andrew Wommack: keluar dari penjara scarcity menuju abundance mentality." },
+        { h: "3. Possibility Thinking (Schuller)", b: "Aktif membedah masalah mencari celah solusi + 10 Prinsip + 4F Leadership." }
+      ]
+    },
+    en: {
+      kicker: "Slide 04 · Book Smart (3 Book Cards)",
+      title: "3 Steps of the Left Foot (ORA / Blessed Thinking)",
+      sub: "A three-book synthesis anchoring the immanent algorithm into active opportunity design.",
+      cards: [
+        { h: "1. Destined To Reign (J. Prince)", b: "Eliminate condemnation; labor from Rest & Right Believing." },
+        { h: "2. You've Already Got It (Wommack)", b: "Break free from scarcity prison into an abundance mentality." },
+        { h: "3. Possibility Thinking (Schuller)", b: "Actively dissect problems for solutions + 10 Commandments + 4F Leadership." }
+      ]
+    }
+  },
+  {
+    id: {
+      kicker: "Slide 05 · Reality Audit (Paradoks Penebusan)",
+      title: "Sudah Ditebus, Mengapa Serigala Batin Masih Liar?",
+      sub: "Dari Homo Corruptorensis (Ruwet) → Homo Sapiens (OTW Genah) → Homo Sovereigntis (Genah).",
+      cards: [
+        { h: "Cermin Raja Daud (Abrahamic)", b: "Readiness gradual sebelum Goliath, namun jatuh di puncak kuasa karena istri Uria → diaudit Nabi Natan." },
+        { h: "Cermin Ken Arok (Nusantara)", b: "Cerdik di Tumapel, namun dikuasai syahwat & ambisi lewat Keris Mpu Gandring → konsekuensi memantul." },
+        { h: "Pelajaran Bisnis", b: "Anugerah tidak membatalkan fisika meja biliar. Tanpa Reality Audit, AI hanya mempertajam Homo Corruptorensis." }
+      ]
+    },
+    en: {
+      kicker: "Slide 05 · Reality Audit (Redemption Paradox)",
+      title: "Redeemed Spiritually, Yet Why Is the Inner Wolf Still Wild?",
+      sub: "From Homo Corruptorensis (Ruwet) → Homo Sapiens (OTW Genah) → Homo Sovereigntis (Genah).",
+      cards: [
+        { h: "King David Mirror (Abrahamic)", b: "Gradual readiness before Goliath, yet fell at peak power over Uriah's wife → audited by Prophet Nathan." },
+        { h: "Ken Arok Mirror (Nusantara)", b: "Street-smart rise, yet hijacked by lust & throne ambition via Mpu Gandring's Kris → fair rebound." },
+        { h: "Business Lesson", b: "Grace does not cancel billiard physics. Without Reality Audit, AI only sharpens Homo Corruptorensis." }
+      ]
+    }
+  },
+  {
+    id: {
+      kicker: "Slide 06 · Peta 5 Titik Serigala Liar",
+      title: "Lupus State di Kepala, Mulut, Dada, Perut, Bawah Perut",
+      sub: "Poros yang sama dilewati saraf vagus—kunci menjinakkan insting purba menjadi kedaulatan.",
+      cards: [
+        { h: "Kepala & Mulut", b: "Licik/manipulatif & lidah berbisa → berubah menjadi jernih & lambe lan laku selaras." },
+        { h: "Dada & Perut", b: "Dengki/amarah & kerakusan koruptif → berubah menjadi lapang (love & care) & rasa cukup." },
+        { h: "Bawah Perut", b: "Birahi & syahwat kuasa (Daud & Ken Arok) → berubah menjadi tertib, setia, & Homo Sovereigntis." }
+      ]
+    },
+    en: {
+      kicker: "Slide 06 · 5-Point Wild Wolf Map",
+      title: "Lupus State: Head, Mouth, Chest, Belly, Lower Belly",
+      sub: "The exact axis traversed by the vagus nerve—turning primal instincts into sovereignty.",
+      cards: [
+        { h: "Head & Mouth", b: "Cunning manipulation & toxic speech → clarity & aligned words and deeds." },
+        { h: "Chest & Belly", b: "Envy/wrath & corrupt greed → generous care & grounded sufficiency." },
+        { h: "Lower Belly", b: "Lust & power abuse (David & Ken Arok) → disciplined fidelity & Homo Sovereigntis." }
+      ]
+    }
+  },
+  {
+    id: {
+      kicker: "Slide 07 · Street Smart 1 & 2",
+      title: "Billiard Thinking × AI LLM sebagai Mesin Probabilitas",
+      sub: "Algoritma empiris berjarak yang membongkar hukum Sebab–Akibat–Konsekuensi–Agensi.",
+      cards: [
+        { h: "Street 1: Billiard Thinking", b: "Terima formasi meja, cari pantulan ban (bank shot), baca meleset sebagai feedback adil." },
+        { h: "Street 2: AI LLM Apa Pun", b: "Simulator meja biliar yang melimpah untuk membedah 5–10 opsi probabilitas dalam detik." },
+        { h: "Peringatan Agensi", b: "Jangan lempar porsi Labora ke Tuhan, dan jangan lempar porsi Agensi mentah-mentah ke AI!" }
+      ]
+    },
+    en: {
+      kicker: "Slide 07 · Street Smart 1 & 2",
+      title: "Billiard Thinking × AI LLM as Probabilistic Engine",
+      sub: "Detached empirical algorithm dismantling Cause–Effect–Consequence–Agency from straight lines.",
+      cards: [
+        { h: "Street 1: Billiard Thinking", b: "Accept the table layout, calculate bank shots, read misses as fair physical feedback." },
+        { h: "Street 2: Any AI LLM", b: "Abundant billiard-table simulator to stress-test 5–10 probability paths in seconds." },
+        { h: "Agency Warning", b: "Do not outsource Labora to God, and do not blindly outsource Agency to AI!" }
+      ]
+    }
+  },
+  {
+    id: {
+      kicker: "Slide 08 · Street Smart 3 (NEW v4.0)",
+      title: "Entrepreneurship & Innovator Mindset: Konversi Nilai Nyata",
+      sub: "Melengkapi simetri 3 Book Smart ↔ 3 Street Smart agar simulasi berubah menjadi arus kas.",
+      cards: [
+        { h: "Bongkar Employee Thinking", b: "Dari pasif menunggu perintah menjadi problem owner (intrapreneur) di divisinya." },
+        { h: "Value Creation", b: "Mengonversi sudut biliar & simulasi AI menjadi produk, efisiensi kerja, dan omzet." },
+        { h: "Eksperimen Berjarak", b: "Action → Calibration → Repetition tanpa takut dihukum (no condemnation)." }
+      ]
+    },
+    en: {
+      kicker: "Slide 08 · Street Smart 3 (NEW v4.0)",
+      title: "Entrepreneurship & Innovator Mindset: Real Value Conversion",
+      sub: "Completing 3 Book Smart ↔ 3 Street Smart symmetry so simulations turn into cash flow.",
+      cards: [
+        { h: "Dismantle Employee Thinking", b: "Shift from passive order-taker to proactive problem owner (intrapreneur)." },
+        { h: "Value Creation", b: "Convert billiard angles & AI simulations into products, efficiency, and revenue." },
+        { h: "Detached Experimentation", b: "Action → Calibration → Repetition free from fear of condemnation." }
+      ]
+    }
+  },
+  {
+    id: {
+      kicker: "Slide 09 · Mahkota Bukti Sejarah (NEW v4.0)",
+      title: "Fan Li (Tao Zhu Gong): Si Manusia Trifibi",
+      sub: "Antitesis Lupus State — bukti nyata Homo Sovereigntis yang teruji di 3 alam kehidupan.",
+      cards: [
+        { h: "Alam 1: Militer & Negara", b: "Menaklukkan Wu bersama Yue, lalu sengaja mundur di puncak kuasa sebelum dimangsa intrik." },
+        { h: "Alam 2: Sipil & Niaga", b: "3× membangun kekayaan raksasa, 3× menghibahkan, lalu memulai siklus entrepreneurial lagi dari nol!" },
+        { h: "Alam 3: Ranah Idea", b: "Mewariskan 12 Prinsip Bisnis Tao Zhu Gong (能 · néng) yang teruji lintas zaman." }
+      ]
+    },
+    en: {
+      kicker: "Slide 09 · Historical Crown Proof (NEW v4.0)",
+      title: "Fan Li (Tao Zhu Gong): The Triphibian Sovereign",
+      sub: "Antithesis of Lupus State — living proof of Homo Sovereigntis across 3 realms.",
+      cards: [
+        { h: "Realm 1: Military & State", b: "Helped Yue conquer Wu, then stepped down at peak power before court intrigue struck." },
+        { h: "Realm 2: Civic & Commerce", b: "Built immense wealth 3×, gave it away 3×, and restarted the entrepreneurial cycle from zero!" },
+        { h: "Realm 3: Realm of Ideas", b: "Left behind Tao Zhu Gong's 12 Business Principles (能 · néng) tested across centuries." }
+      ]
+    }
+  },
+  {
+    id: {
+      kicker: "Slide 10 · Gempur VUCA",
+      title: "4 Tiang Sebab–Akibat–Konsekuensi–Agensi Menggempur VUCA",
+      sub: "Setiap badai bisnis dipetakan secara dingin oleh peneliti berjarak di kaki kanan LABORA.",
+      cards: [
+        { h: "V (Sebab) & U (Konsekuensi)", b: "Opening tenang saat pasar bergejolak + uji skenario & eksperimen kecil via AI LLM." },
+        { h: "C (Akibat Non-Linear)", b: "Urai kerumitan pakai Possibility Thinking, bank shot biliar, & kecerdikan néng (能)." },
+        { h: "A (Agensi Berdaulat)", b: "Pegang stik sebagai problem owner (Homo Sovereigntis) dengan kepemimpinan 4F." }
+      ]
+    },
+    en: {
+      kicker: "Slide 10 · Conquering VUCA",
+      title: "4 Pillars of Cause–Effect–Consequence–Agency vs. VUCA",
+      sub: "Every business storm mapped calmly by the detached researcher of LABORA.",
+      cards: [
+        { h: "V (Cause) & U (Consequence)", b: "Calm opening in volatility + scenario stress-testing & lean experiments via AI LLMs." },
+        { h: "C (Non-Linear Effect)", b: "Untangle complexity using Possibility Thinking, bank shots, & néng (能)." },
+        { h: "A (Sovereign Agency)", b: "Hold the cue as a problem owner (Homo Sovereigntis) with 4F leadership." }
+      ]
+    }
+  },
+  {
+    id: {
+      kicker: "Slide 11 · Babak 1 (video_5.mp4)",
+      title: "Opening yang Salah, Giliran Berpindah ke Lawan",
+      sub: "“Salah opening, giliran pindah ke lawan.”",
+      cards: [
+        { h: "Jebakan Panik", b: "Break tergesa di tengah Homo Homini Lupus langsung menyerahkan kendali meja." },
+        { h: "Pijakan ORA", b: "Mulai dari ketenangan imanen Destined To Reign sebelum menyodok keputusan pertama." },
+        { h: "Pijakan AI", b: "Konteks prompt yang jernih menentukan kualitas seluruh rangkaian eksekusi." }
+      ]
+    },
+    en: {
+      kicker: "Slide 11 · Act 1 (video_5.mp4)",
+      title: "A Flawed Opening Surrenders the Turn",
+      sub: "“Miss the opening break, and control passes to your rival.”",
+      cards: [
+        { h: "Panic Trap", b: "A rushed break amidst Homo Homini Lupus immediately forfeits control." },
+        { h: "ORA Anchor", b: "Begin from the immanent calm of Destined To Reign before your first strike." },
+        { h: "AI Anchor", b: "Clear opening context determines the accuracy of every downstream output." }
+      ]
+    }
+  },
+  {
+    id: {
+      kicker: "Slide 12 · Babak 2 (video_4.mp4)",
+      title: "Kerumitan dan Kompleksitas Diatasi oleh Kemahiran",
+      sub: "“Kerumitan dan kompleksitas diatasi oleh kemahiran.”",
+      cards: [
+        { h: "Vagal Calm", b: "Saraf vagus yang tenang menjaga tangan peneliti berjarak tetap stabil." },
+        { h: "Urutan Mahir", b: "Memecah kerumitan bisnis satu per satu secara tertib dan terukur." },
+        { h: "OTW Genah", b: "Transisi nyata dari kepanikan Ruwet menuju keteraturan Homo Sapiens." }
+      ]
+    },
+    en: {
+      kicker: "Slide 12 · Act 2 (video_4.mp4)",
+      title: "Complexity Is Untangled by Mastery",
+      sub: "“Tangled complexity is solved by disciplined mastery.”",
+      cards: [
+        { h: "Vagal Calm", b: "A calm vagus nerve keeps the detached researcher's hand steady." },
+        { h: "Mastery Sequence", b: "Breaking down business complexity one disciplined step at a time." },
+        { h: "OTW Genah", b: "The real shift from tangled Ruwet panic into ordered Homo Sapiens." }
+      ]
+    }
+  },
+  {
+    id: {
+      kicker: "Slide 13 · Babak 3 (video_3.mp4)",
+      title: "Di Atas Mahir Ada Neng (Out of the Box)",
+      sub: "“Melampaui mahir ada Out of The Box — hanya Tuhan dan dia yang tahu arah bolanya.”",
+      cards: [
+        { h: "Possibility & Innovator", b: "Menolak impossibility habit; melihat sudut pantulan ban saat pintu depan tertutup." },
+        { h: "Néng (能) Tao Zhu Gong", b: "Daya cipta dan keluwesan membaca peluang yang tak terlihat rata-rata orang." },
+        { h: "Sparring AI LLM", b: "Memakai AI untuk mengeksplorasi sudut out-of-the-box dengan cepat." }
+      ]
+    },
+    en: {
+      kicker: "Slide 13 · Act 3 (video_3.mp4)",
+      title: "Beyond Mastery Lies Néng (Out of the Box)",
+      sub: "“Beyond mastery lies Out of the Box — only God and the player know the path.”",
+      cards: [
+        { h: "Possibility & Innovator", b: "Rejecting impossibility habits; spotting bank-shot angles when doors close." },
+        { h: "Tao Zhu Gong's Néng (能)", b: "Creative agility to spot hidden openings unseen by average players." },
+        { h: "AI LLM Sparring", b: "Using AI to rapidly explore out-of-the-box angles and scenarios." }
+      ]
+    }
+  },
+  {
+    id: {
+      kicker: "Slide 14 · Babak 4 (video_2.mp4)",
+      title: "Kemahiran yang Siap, Memakan Semua Peluang",
+      sub: "“Kemahiran yang siap, memakan semua peluang.”",
+      cards: [
+        { h: "Abundance × Ownership", b: "Sadar aset sudah ada (Wommack) + eksekusi entrepreneurship yang sigap." },
+        { h: "Eksekusi Beruntun", b: "Begitu meja terbuka, tim yang siap menyapu peluang menjadi omzet nyata." },
+        { h: "Integritas Terjaga", b: "Menang besar tanpa membiarkan serigala batin membajak keberhasilan." }
+      ]
+    },
+    en: {
+      kicker: "Slide 14 · Act 4 (video_2.mp4)",
+      title: "Prepared Mastery Sweeps Every Opportunity",
+      sub: "“Readiness sweeps every open ball on the table.”",
+      cards: [
+        { h: "Abundance × Ownership", b: "Recognizing assets are in hand (Wommack) + agile entrepreneurial execution." },
+        { h: "Consecutive Execution", b: "Once the table opens, prepared teams convert opportunities into revenue." },
+        { h: "Guarded Integrity", b: "Winning big without letting the inner wolf hijack success." }
+      ]
+    }
+  },
+  {
+    id: {
+      kicker: "Slide 15 · Babak 5 (video_1.mp4)",
+      title: "Inilah NENG yang Sesungguhnya: OMBAK",
+      sub: "“Risiko ditanggulangi readiness yang safety.”",
+      cards: [
+        { h: "Samudra VUCA", b: "Ombak perubahan tidak bisa dihentikan, tetapi arus dan drop-nya bisa dibaca." },
+        { h: "Teladan Fan Li", b: "Berdaulat di 3 alam — sanggup memulai siklus entrepreneurial berkali-kali dari nol." },
+        { h: "Homo Sovereigntis", b: "Berdaulat di atas risiko, bebas memilih menunggangi ombak atau teduh di pantai." }
+      ]
+    },
+    en: {
+      kicker: "Slide 15 · Act 5 (video_1.mp4)",
+      title: "This Is True NÉNG: THE WAVE",
+      sub: "“Risk is mastered through safe, disciplined readiness.”",
+      cards: [
+        { h: "VUCA Ocean", b: "Waves of change cannot be stopped, but their drop and currents can be read." },
+        { h: "Fan Li's Benchmark", b: "Sovereign across 3 realms — able to restart entrepreneurial cycles from zero." },
+        { h: "Homo Sovereigntis", b: "Sovereign above risk, free to ride the wave or rest calmly ashore." }
+      ]
+    }
+  },
+  {
+    id: {
+      kicker: "Slide 16 · Simpul Akhir & Before–After Test",
+      title: "Realizing Ora Et Labora: 26 SDM Siap Skala Bisnis",
+      sub: "Tenangkan batin lewat ORA (Imanen), jinakkan serigala batin, lalu pegang stik LABORA (Empiris)!",
+      cards: [
+        { h: "3 Book Smart (ORA)", b: "Prince, Wommack, Schuller + Saraf Vagus → bebas scarcity & condemnation." },
+        { h: "Rem Reality Audit", b: "5 Titik serigala batin terjinakkan → melangkah menuju Homo Sovereigntis." },
+        { h: "3 Street Smart → Fan Li", b: "Billiard × AI LLM × Entrepreneurship → engine siap skala bisnis!" }
+      ]
+    },
+    en: {
+      kicker: "Slide 16 · Closing & Before–After Test",
+      title: "Realizing Ora Et Labora: 26 Staff Ready to Scale",
+      sub: "Calm your spirit via ORA (Immanent), tame your inner wolf, then hold your LABORA (Empirical) cue!",
+      cards: [
+        { h: "3 Book Smart (ORA)", b: "Prince, Wommack, Schuller + Vagal calm → free from scarcity & condemnation." },
+        { h: "Reality Audit Brake", b: "5 Inner Wolf points tamed → advancing toward Homo Sovereigntis." },
+        { h: "3 Street Smart → Fan Li", b: "Billiard × AI LLM × Entrepreneurship → engine ready to scale!" }
+      ]
+    }
+  }
+];
+
+const anatomyData = [
+  {
+    num: "01",
+    id: {
+      part: "Kepala (Nalar & Kalkulasi)",
+      lupus: "Licik, manipulatif, sombong intelektual. Memakai kecerdasan & AI untuk merekayasa laporan, mengakali sistem, dan overthinking penuh curiga.",
+      sov: "Jernih & bijak (prefrontal cortex aktif). Berperan sebagai peneliti berjarak yang memakai Billiard Thinking & AI LLM secara jujur."
+    },
+    en: {
+      part: "Head (Reason & Calculation)",
+      lupus: "Cunning, manipulative, intellectually arrogant. Uses intelligence & AI to fudge reports, game systems, and overthink in suspicion.",
+      sov: "Clear & wise (prefrontal cortex online). Acts as a detached researcher applying Billiard Thinking & AI LLMs honestly."
+    }
+  },
+  {
+    num: "02",
+    id: {
+      part: "Mulut (Lidah & Ucapan)",
+      lupus: "Berbisa, tukang ngibul, munafik. Janji manis di depan, menusuk di belakang; politik kantor, gosip, dan menebar condemnation.",
+      sov: "Jujur & menyembuhkan (lambe lan laku kudhu podho). Menjalankan komunikasi 4F: Frank, Firm, Friendly, Fair."
+    },
+    en: {
+      part: "Mouth (Speech & Tongue)",
+      lupus: "Venomous, deceitful, hypocritical. Sweet upfront, stabbing behind; office politics, gossip, and spreading condemnation.",
+      sov: "Truthful & healing (words aligned with deeds). Practices 4F communication: Frank, Firm, Friendly, Fair."
+    }
+  },
+  {
+    num: "03",
+    id: {
+      part: "Dada (Ego, Iri & Amarah)",
+      lupus: "Dendam, dengki, haus pengakuan. Dikuasai scarcity mentality: menyabotase ide rekan yang lebih cemerlang karena takut tersaingi.",
+      sov: "Lapang & penuh love and care (ngeman, ngemong, ngrawat, ngrumat, ngruwat). Berkolaborasi dengan jiwa besar."
+    },
+    en: {
+      part: "Chest (Ego, Envy & Wrath)",
+      lupus: "Resentful, envious, status-hungry. Trapped in scarcity mentality: sabotaging peers' bright ideas out of insecurity.",
+      sov: "Open-hearted & caring (ngeman, ngemong, ngrawat, ngrumat, ngruwat). Collaborates generously."
+    }
+  },
+  {
+    num: "04",
+    id: {
+      part: "Perut (Kerakusan & Konsumsi)",
+      lupus: "Serakah & tak pernah kenyang—pusat Homo Corruptorensis. Mark-up anggaran, kickback, dan memakan jatah yang bukan haknya.",
+      sov: "Cukup & tahu batas (abundance mentality ala Fan Li: 3× kaya, 3× hibah). Fokus menciptakan nilai tambah nyata."
+    },
+    en: {
+      part: "Belly (Greed & Consumption)",
+      lupus: "Insatiable greed—the core of Homo Corruptorensis. Budget mark-ups, kickbacks, and devouring what is not theirs.",
+      sov: "Grounded sufficiency (Fan Li's abundance: 3× wealth, 3× given away). Focused on creating real value."
+    }
+  },
+  {
+    num: "05",
+    id: {
+      part: "Bawah Perut (Birahi & Syahwat Kuasa)",
+      lupus: "Insting purba paling primitif: nafsu tak terkendali & abuse of power—cermin Raja Daud (istri Uria) & Ken Arok (Keris Mpu Gandring).",
+      sov: "Tertib, setia, & terjaga kedaulatannya (Homo Sovereigntis). Kuasa yang naik justru memperkokoh integritas."
+    },
+    en: {
+      part: "Lower Belly (Lust & Power Craving)",
+      lupus: "Most primal instinct: unchecked lust & abuse of power—mirror of King David (Uriah's wife) & Ken Arok (Mpu Gandring's Kris).",
+      sov: "Disciplined, faithful, & sovereign (Homo Sovereigntis). Rising power strengthens rather than breaks integrity."
+    }
+  }
+];
+
+const simIndicators = [
+  {
+    id: "1. Ketenangan Saraf Vagus & Algoritma Imanen (ORA)",
+    en: "1. Vagal Calm & Immanent Algorithm (ORA)",
+    before: 2.5, after: 4.5
+  },
+  {
+    id: "2. Abundance Mentality (Keluar dari Penjara Scarcity)",
+    en: "2. Abundance Mentality (Out of Scarcity Prison)",
+    before: 2.0, after: 4.5
+  },
+  {
+    id: "3. Pengendalian Serigala Batin 5 Titik (Reality Audit)",
+    en: "3. Taming the 5-Point Inner Wolf (Reality Audit)",
+    before: 2.5, after: 4.5
+  },
+  {
+    id: "4. Billiard Thinking & Jarak Peneliti Empiris (Gempur VUCA)",
+    en: "4. Billiard Thinking & Detached Empirical Distance (vs. VUCA)",
+    before: 2.0, after: 4.5
+  },
+  {
+    id: "5. Agensi Berdaulat Memanfaatkan AI LLM Apa Pun",
+    en: "5. Sovereign Agency Leveraging Any AI LLM",
+    before: 2.5, after: 4.5
+  },
+  {
+    id: "6. Entrepreneurship & Innovator Mindset (Ownership & Skala Bisnis)",
+    en: "6. Entrepreneurship & Innovator Mindset (Ownership & Business Scale)",
+    before: 2.0, after: 4.5
+  }
+];
+
+function renderSlide() {
+  const s = slides[currentSlide][currentLang];
+  const stage = document.getElementById('slideStage');
+  const cardsHtml = s.cards.map(c => `<div class="slide-card"><strong>${c.h}</strong><span>${c.b}</span></div>`).join('');
+  stage.innerHTML = `
+    <div class="slide-kicker">${s.kicker}</div>
+    <h3 class="slide-title">${s.title}</h3>
+    <p class="slide-sub">${s.sub}</p>
+    <div class="slide-cards">${cardsHtml}</div>
+  `;
+  document.getElementById('slideCounter').textContent = `Slide ${currentSlide + 1} / ${slides.length}`;
+}
+
+function nextSlide(){ currentSlide = (currentSlide + 1) % slides.length; renderSlide(); }
+function prevSlide(){ currentSlide = (currentSlide - 1 + slides.length) % slides.length; renderSlide(); }
+function toggleFullscreenDeck(){
+  const el = document.getElementById('deckBox');
+  if(!document.fullscreenElement){ el.requestFullscreen && el.requestFullscreen(); }
+  else { document.exitFullscreen && document.exitFullscreen(); }
+}
+
+function renderAnatomy() {
+  const grid = document.getElementById('anatomyGrid');
+  grid.innerHTML = anatomyData.map(item => {
+    const t = item[currentLang];
+    const text = anatomyMode === 'lupus' ? t.lupus : t.sov;
+    const cls = anatomyMode === 'lupus' ? 'mode-lupus' : 'mode-sovereign';
+    return `
+      <div class="anatomy-card ${cls}">
+        <div class="anatomy-head">
+          <span>${t.part}</span>
+          <span class="anatomy-num">${item.num}</span>
+        </div>
+        <p class="anatomy-body">${text}</p>
+      </div>
+    `;
+  }).join('');
+}
+
+function setAnatomyMode(mode) {
+  anatomyMode = mode;
+  document.getElementById('btnModeLupus').className = 'lupus-mode-btn' + (mode === 'lupus' ? ' active-lupus' : '');
+  document.getElementById('btnModeSov').className = 'lupus-mode-btn' + (mode === 'sovereign' ? ' active-sovereign' : '');
+  renderAnatomy();
+}
+
+function renderSim() {
+  const grid = document.getElementById('simGrid');
+  grid.innerHTML = simIndicators.map((ind, i) => `
+    <div class="sim-row">
+      <div class="sim-row-title">${ind[currentLang]}</div>
+      <div class="sim-sliders">
+        <div class="slider-group">
+          <label><span>Before</span><strong id="valB${i}">${ind.before.toFixed(1)}</strong></label>
+          <input type="range" min="1" max="5" step="0.5" value="${ind.before}" oninput="updateSim(${i}, 'before', this.value)">
+        </div>
+        <div class="slider-group">
+          <label><span>After</span><strong id="valA${i}">${ind.after.toFixed(1)}</strong></label>
+          <input type="range" min="1" max="5" step="0.5" value="${ind.after}" oninput="updateSim(${i}, 'after', this.value)">
+        </div>
+      </div>
+    </div>
+  `).join('');
+  calcSim();
+}
+
+function updateSim(idx, key, val) {
+  simIndicators[idx][key] = parseFloat(val);
+  document.getElementById((key === 'before' ? 'valB' : 'valA') + idx).textContent = parseFloat(val).toFixed(1);
+  calcSim();
+}
+
+function calcSim() {
+  const avgB = simIndicators.reduce((a, b) => a + b.before, 0) / simIndicators.length;
+  const avgA = simIndicators.reduce((a, b) => a + b.after, 0) / simIndicators.length;
+  const diff = avgA - avgB;
+  const pct = avgB > 0 ? Math.round((diff / avgB) * 100) : 0;
+  document.getElementById('kpiBefore').textContent = avgB.toFixed(2);
+  document.getElementById('kpiAfter').textContent = avgA.toFixed(2);
+  document.getElementById('kpiDelta').textContent = `${diff >= 0 ? '+' : ''}${diff.toFixed(2)} (${diff >= 0 ? '+' : ''}${pct}%)`;
+  let status = '';
+  if (avgA >= 4.0) status = currentLang === 'id' ? 'GENAH · SIAP SKALA' : 'GENAH · READY TO SCALE';
+  else if (avgA >= 3.0) status = currentLang === 'id' ? 'OTW GENAH · PROGRESIF' : 'OTW GENAH · PROGRESSING';
+  else status = currentLang === 'id' ? 'RUWET · PERLU AUDIT' : 'RUWET · NEEDS AUDIT';
+  document.getElementById('kpiStatus').textContent = status;
+}
+
+function applyTargetSim() {
+  const targets = [[2.0,4.5],[2.0,4.5],[2.0,4.5],[2.0,4.5],[2.5,4.5],[2.0,4.5]];
+  targets.forEach((t, i) => { simIndicators[i].before = t[0]; simIndicators[i].after = t[1]; });
+  renderSim();
+}
+
+function resetSim() {
+  const defs = [[2.5,4.5],[2.0,4.5],[2.5,4.5],[2.0,4.5],[2.5,4.5],[2.0,4.5]];
+  defs.forEach((d, i) => { simIndicators[i].before = d[0]; simIndicators[i].after = d[1]; });
+  renderSim();
+}
+
+function setLang(lang) {
+  currentLang = lang;
+  document.documentElement.setAttribute('data-lang', lang);
+  document.documentElement.setAttribute('lang', lang);
+  document.getElementById('btn-id').classList.toggle('active', lang === 'id');
+  document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+  renderSlide();
+  renderAnatomy();
+  renderSim();
+}
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight') nextSlide();
+  if (e.key === 'ArrowLeft') prevSlide();
+});
+
+// Initialize
+setLang('id');
+</script>
+</body>
+</html>
